@@ -1,0 +1,69 @@
+{
+ "version": "1.0",
+ "symbols": [
+  {
+   "id": "door-swing",
+   "svg": "assets/symbols/door-swing.svg"
+  },
+  {
+   "id": "window",
+   "svg": "assets/symbols/window.svg"
+  },
+  {
+   "id": "double-door",
+   "svg": "assets/symbols/double-door.svg"
+  },
+  {
+   "id": "stair",
+   "svg": "assets/symbols/stair.svg"
+  },
+  {
+   "id": "north-arrow",
+   "svg": "assets/symbols/north-arrow.svg"
+  },
+  {
+   "id": "dimension-line",
+   "svg": "assets/symbols/dimension-line.svg"
+  },
+  {
+   "id": "section-cut",
+   "svg": "assets/symbols/section-cut.svg"
+  },
+  {
+   "id": "level-marker",
+   "svg": "assets/symbols/level-marker.svg"
+  },
+  {
+   "id": "grid-bubble",
+   "svg": "assets/symbols/grid-bubble.svg"
+  },
+  {
+   "id": "column",
+   "svg": "assets/symbols/column.svg"
+  },
+  {
+   "id": "furniture-bed",
+   "svg": "assets/symbols/furniture-bed.svg"
+  },
+  {
+   "id": "furniture-sofa",
+   "svg": "assets/symbols/furniture-sofa.svg"
+  },
+  {
+   "id": "furniture-table",
+   "svg": "assets/symbols/furniture-table.svg"
+  },
+  {
+   "id": "toilet",
+   "svg": "assets/symbols/toilet.svg"
+  },
+  {
+   "id": "sink-symbol",
+   "svg": "assets/symbols/sink-symbol.svg"
+  },
+  {
+   "id": "door-swing-90",
+   "svg": "assets/symbols/door-swing-90.svg"
+  }
+ ]
+}

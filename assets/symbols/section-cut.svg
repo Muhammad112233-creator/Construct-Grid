@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#1a1d21" stroke-width="2">
+<title>Section marker</title>
+<circle cx="50" cy="50" r="30" stroke-width="3"/><line x1="50" y1="8" x2="50" y2="42" stroke-width="3"/><line x1="50" y1="58" x2="50" y2="92" stroke-width="3"/><path d="M44 16 L50 6 L56 16"/>
+</svg>

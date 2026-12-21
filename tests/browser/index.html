@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>CONSTRUCT GRID — Browser Tests</title>
+<style>
+  body { font-family: Consolas, monospace; background: #14171a; color: #d6dde3; padding: 24px; }
+  h1 { font-size: 18px; color: #e8edf2; }
+  .ok { color: #7fc98a; } .fail { color: #e0716f; }
+  li { margin: 3px 0; }
+  #summary { font-size: 16px; margin: 14px 0; padding: 10px; border: 1px solid #333; }
+  canvas { display: none; }
+</style>
+</head>
+<body>
+<h1>CONSTRUCT GRID — browser-only test suite (PNG/JPEG exports, IndexedDB storage)</h1>
+<div id="summary">Running…</div>
+<ul id="results"></ul>
+<canvas id="probe" width="10" height="10"></canvas>
+
+<script src="../../js/core/utils.js"></script>
+<script src="../../js/core/units.js"></script>
+<script src="../../js/geometry/math.js"></script>
+<script src="../../js/project/model.js"></script>
+<script src="../../js/storage/db.js"></script>
+<script src="../../js/storage/store.js"></script>
+<script src="../../js/furniture/catalog.js"></script>
+<script src="../../js/furniture/engine.js"></script>
+<script src="../../js/constraints/checks.js"></script>
+<script src="../../js/generation/engine.js"></script>
+<script src="../../js/cad/render.js"></script>
+<script src="../../js/export/dxf.js"></script>
+<script src="../../js/export/engine.js"></script>
+<script>
+(async function () {
+  const out = document.getElementById('results');
+  const summary = document.getElementById('summary');
+  let pass = 0, fail = 0;
+  function ok(name, cond, detail) {
+    const li = document.createElement('li');
+    if (cond) { pass++; li.className = 'ok'; li.textContent = '✓ ' + name; }
+    else { fail++; li.className = 'fail'; li.textContent = '✗ ' + name + (detail ? ' — ' + detail : ''); }
+    out.appendChild(li);
+  }
+
+  function makeProject() {
+    const p = CG.model.makeProject({ name: 'Browser Test', width: 12, length: 18 });
+    const alts = CG.generator.generateAlternatives({
+      plotPoints: p.plot.points, setbacks: p.plot.setbacks,
+      roomRequests: [{ roomType: 'bedroom', count: 2 }, { roomType: 'kitchen', count: 1 }, { roomType: 'bathroom', count: 1 }],
+      corridorWidth: 1.2
+    }, 4);
+    const chosen = alts.find(a => a.feasible) || alts[0];
+    CG.generator.candidateToObjects(chosen).forEach(o => CG.model.activeFloor(p).objects.push(o));
+    return p;
+  }
+
+  // 1. PNG export (canvas)
+  try {
+    const p = makeProject();
+    const png = await CG.exportEngine.exportPNG(p, { width: 800, height: 600 });
+    ok('PNG export returns a PNG data/blob',
+      png instanceof Blob ? png.type === 'image/png' : String(png).startsWith('data:image/png'),
+      typeof png);
+  } catch (e) { ok('PNG export', false, e.message); }
+
+  // 2. JPEG export (canvas)
+  try {
+    const p = makeProject();
+    const jpg = await CG.exportEngine.exportJPEG(p, { width: 800, height: 600, quality: 0.9 });
+    ok('JPEG export returns a JPEG data/blob',
+      jpg instanceof Blob ? jpg.type === 'image/jpeg' : String(jpg).startsWith('data:image/jpeg'),
+      typeof jpg);
+  } catch (e) { ok('JPEG export', false, e.message); }
+
+  // 3. IndexedDB storage round-trip
+  try {
+    const p = makeProject();
+    p.name = 'IDB Round Trip';
+    await CG.db.putProject(p);
+    const back = await CG.db.getProject(p.id);
+    ok('IndexedDB project save + load preserves geometry',
+      back && back.floors[0].objects.length === p.floors[0].objects.length && back.name === 'IDB Round Trip');
+    const list = await CG.db.listProjects();
+    ok('IndexedDB lists the saved project', Array.isArray(list) && list.some(x => x.id === p.id));
+    await CG.db.deleteProject(p.id);
+    const gone = await CG.db.getProject(p.id);
+    ok('IndexedDB project delete works', !gone);
+  } catch (e) { ok('IndexedDB storage round-trip', false, e.message); }
+
+  // 4. Settings round-trip (used by autosave/restore)
+  try {
+    await CG.db.putSetting('browsertest', { v: 42 });
+    const s = await CG.db.getSetting('browsertest');
+    ok('IndexedDB settings round-trip', s && s.v === 42);
+  } catch (e) { ok('IndexedDB settings round-trip', false, e.message); }
+
+  // 5. ZIP export via Blob download path
+  try {
+    const p = makeProject();
+    const zip = CG.exportEngine.exportProjectZip(p);
+    ok('ZIP export produces PK archive bytes', zip && zip.length > 400 && zip[0] === 0x50 && zip[1] === 0x4b);
+  } catch (e) { ok('ZIP export', false, e.message); }
+
+  // 6. SVG export
+  try {
+    const svg = CG.exportEngine.exportSVG(makeProject(), {});
+    ok('SVG export renders', typeof svg === 'string' && svg.includes('<svg'));
+  } catch (e) { ok('SVG export', false, e.message); }
+
+  // 7. DXF export
+  try {
+    const dxf = CG.exportDXF.export(makeProject());
+    ok('DXF export renders entities', typeof dxf === 'string' && dxf.includes('ENTITIES'));
+  } catch (e) { ok('DXF export', false, e.message); }
+
+  // 8. PDF export
+  try {
+    const pdf = CG.exportEngine.exportPDF(makeProject(), {});
+    ok('PDF export builds %PDF document', String(pdf).startsWith('%PDF-') || (pdf instanceof Uint8Array && pdf.length > 500));
+  } catch (e) { ok('PDF export', false, e.message); }
+
+  summary.textContent = `PASS ${pass}  FAIL ${fail}`;
+  summary.className = fail ? 'fail' : 'ok';
+})();
+</script>
+</body>
+</html>

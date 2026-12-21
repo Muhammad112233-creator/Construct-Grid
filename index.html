@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#2c3e50"/>
+<title>CONSTRUCT GRID — Architectural Design &amp; Floor-Plan CAD</title>
+<link rel="manifest" href="manifest.json"/>
+<link rel="icon" href="assets/icons/app-icon-192.png"/>
+<link rel="stylesheet" href="css/reset.css"/>
+<link rel="stylesheet" href="css/variables.css"/>
+<link rel="stylesheet" href="css/layout.css"/>
+<link rel="stylesheet" href="css/toolbar.css"/>
+<link rel="stylesheet" href="css/panels.css"/>
+<link rel="stylesheet" href="css/workspace.css"/>
+<link rel="stylesheet" href="css/dialogs.css"/>
+<link rel="stylesheet" href="css/components.css"/>
+<link rel="stylesheet" href="css/themes.css"/>
+<link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body data-theme="light">
+
+<div id="app">
+
+  <!-- ============================================================ top -->
+  <header id="topbar">
+    <div id="app-title">
+      <span class="app-mark">CG</span>
+      <span class="app-name">CONSTRUCT GRID</span>
+      <span class="app-tag">Architectural Design · Floor Plans · CAD</span>
+    </div>
+    <div id="command-bar">
+      <input id="command-input" placeholder="Type a command… (e.g. generate, export, wall, undo)" autocomplete="off"/>
+    </div>
+    <div id="topbar-right">
+      <button class="btn btn-small" id="btn-install" hidden>Install App</button>
+    </div>
+  </header>
+  <nav id="menubar" aria-label="Application menu"></nav>
+  <div id="toolbar" class="toolbar"></div>
+
+  <!-- ============================================================ main -->
+  <div id="main-row">
+
+    <aside id="left-panel" class="side-panel">
+      <div class="panel-title">Tools</div>
+      <div id="tool-palette"></div>
+    </aside>
+    <div id="drag-left" class="drag-handle vertical" title="Drag to resize"></div>
+
+    <section id="workspace">
+      <div id="workspace-toolbar">
+        <div class="view-btn-group">
+          <button class="view-btn active" id="view-2d">2D Plan</button>
+          <button class="view-btn" id="view-3d">3D View</button>
+          <button class="view-btn" id="view-split">Split</button>
+        </div>
+        <div class="workspace-hint" id="workspace-hint">Select a tool from the left palette. Middle-drag or Space-drag to pan; wheel to zoom.</div>
+      </div>
+      <div id="workspace-body">
+        <div id="workspace-canvas">
+          <svg id="cad-canvas" xmlns="http://www.w3.org/2000/svg" tabindex="0">
+            <defs>
+              <pattern id="grid-pattern" width="0.5" height="0.5" patternUnits="userSpaceOnUse">
+                <path d="M 0.5 0 L 0 0 0 0.5" fill="none" stroke="#d8dde2" stroke-width="0.012"/>
+              </pattern>
+            </defs>
+            <rect id="grid-rect" x="0" y="0" width="10" height="10" fill="url(#grid-pattern)"/>
+            <g id="viewport"></g>
+            <g id="overlay"></g>
+            <g id="preview"></g>
+          </svg>
+        </div>
+        <div id="workspace-3d" style="display:none"></div>
+      </div>
+    </section>
+
+    <div id="drag-right" class="drag-handle vertical" title="Drag to resize"></div>
+    <aside id="right-panel" class="side-panel">
+      <div class="panel-tabs">
+        <button class="panel-tab active" data-panel="panel-navigator">Project</button>
+        <button class="panel-tab" data-panel="panel-layers">Layers</button>
+        <button class="panel-tab" data-panel="panel-properties">Properties</button>
+        <button class="panel-tab" data-panel="panel-help">Help</button>
+      </div>
+      <div id="panel-navigator" class="panel-body">
+        <div class="panel-title">Project Navigator</div>
+        <div id="navigator-tree"></div>
+      </div>
+      <div id="panel-layers" class="panel-body" hidden>
+        <div class="panel-title">Layers</div>
+        <div id="layers-list"></div>
+        <div id="layers-actions" class="panel-actions"></div>
+      </div>
+      <div id="panel-properties" class="panel-body" hidden>
+        <div class="panel-title">Properties</div>
+        <div id="properties-body"></div>
+      </div>
+      <div id="panel-help" class="panel-body" hidden>
+        <div class="panel-title">Quick Help</div>
+        <div class="help-content">
+          <h4>Getting around</h4>
+          <ul>
+            <li><b>Pan:</b> middle-drag or Space-drag</li>
+            <li><b>Zoom:</b> mouse wheel</li>
+            <li><b>Select:</b> click objects; Shift-click to add; drag for box selection</li>
+            <li><b>Undo/Redo:</b> Ctrl+Z / Ctrl+Y</li>
+            <li><b>Generate plans:</b> Architecture menu (Ctrl+G)</li>
+          </ul>
+          <h4>Workflow</h4>
+          <ul>
+            <li>New Project → set plot size</li>
+            <li>Generate Floor Plans → compare alternatives</li>
+            <li>Edit walls/doors/windows/furniture</li>
+            <li>Analyze → run design checks</li>
+            <li>Export → PNG/SVG/PDF/DXF/JSON/ZIP</li>
+          </ul>
+          <p class="warning">Regulation values marked UNVERIFIED must be confirmed with the relevant authority and a qualified professional before submission.</p>
+          <button class="btn btn-small" id="help-onboarding">Show full onboarding</button>
+          <button class="btn btn-small" id="help-shortcuts">Keyboard shortcuts</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ============================================================ bottom -->
+  <div id="drag-bottom" class="drag-handle horizontal" title="Drag to resize"></div>
+  <footer id="bottom-panel">
+    <div id="statusbar">
+      <span class="status-item" id="status-coords">X: 0.00  Y: 0.00</span>
+      <span class="status-item" id="status-tool">Tool: select</span>
+      <span class="status-item" id="status-layer">Layer: —</span>
+      <span class="status-item" id="status-scale">Zoom: 40 px/m</span>
+      <span class="status-item" id="status-sel">Sel: 0</span>
+      <span class="status-item" id="status-grid">Grid: ON</span>
+      <span class="status-item" id="status-snap">Snap: ON</span>
+      <span class="status-item save-idle" id="status-save">Not saved</span>
+    </div>
+  </footer>
+</div>
+
+<div id="toast-host"></div>
+
+<!-- ============================================================ libraries (local) -->
+<script src="libraries/three.min.js"></script>
+<script src="libraries/OrbitControls.js"></script>
+
+<!-- ============================================================ core -->
+<script src="js/core/utils.js"></script>
+<script src="js/core/units.js"></script>
+<script src="js/geometry/math.js"></script>
+
+<!-- ============================================================ project & storage -->
+<script src="js/project/model.js"></script>
+<script src="js/storage/db.js"></script>
+<script src="js/storage/store.js"></script>
+
+<!-- ============================================================ domain engines -->
+<script src="js/furniture/catalog.js"></script>
+<script src="js/furniture/engine.js"></script>
+<script src="js/regulations/profiles.js"></script>
+<script src="js/constraints/checks.js"></script>
+<script src="js/generation/engine.js"></script>
+<script src="js/architecture/engine.js"></script>
+<script src="js/validation/engine.js"></script>
+
+<!-- ============================================================ CAD -->
+<script src="js/cad/render.js"></script>
+<script src="js/cad/engine.js"></script>
+<script src="js/drawing/tools.js"></script>
+
+<!-- ============================================================ export & 3D -->
+<script src="js/export/dxf.js"></script>
+<script src="js/export/engine.js"></script>
+<script src="js/visualization-3d/viz.js"></script>
+
+<!-- ============================================================ data (sample projects) -->
+<script src="data/sample-projects/samples.js"></script>
+
+<!-- ============================================================ UI -->
+<script src="js/ui/ui.js"></script>
+<script src="js/ui/dialogs.js"></script>
+<script src="js/app.js"></script>
+<script>
+// Panel tabs
+document.querySelectorAll('.panel-tab').forEach(function (tab) {
+  tab.addEventListener('click', function () {
+    document.querySelectorAll('.panel-tab').forEach(function (t) { t.classList.remove('active'); });
+    tab.classList.add('active');
+    document.querySelectorAll('.panel-body').forEach(function (b) { b.hidden = true; });
+    document.getElementById(tab.dataset.panel).hidden = false;
+  });
+});
+document.getElementById('help-onboarding').addEventListener('click', function () { CG.ui.onboarding(); });
+document.getElementById('help-shortcuts').addEventListener('click', function () { CG.ui.shortcutsDialog(); });
+// PWA install prompt
+var deferredInstall = null;
+window.addEventListener('beforeinstallprompt', function (e) {
+  e.preventDefault();
+  deferredInstall = e;
+  var btn = document.getElementById('btn-install');
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    btn.hidden = true;
+    if (deferredInstall) { deferredInstall.prompt(); deferredInstall = null; }
+  });
+});
+</script>
+</body>
+</html>

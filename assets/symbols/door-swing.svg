@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#1a1d21" stroke-width="2">
+<title>Door swing</title>
+<path d="M15 85 V25" stroke-width="6"/><path d="M15 25 A60 60 0 0 1 75 85" stroke-dasharray="4 4"/><path d="M15 25 L75 25" stroke-width="4"/>
+</svg>

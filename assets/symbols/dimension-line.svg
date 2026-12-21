@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#1a1d21" stroke-width="2">
+<title>Dimension line</title>
+<line x1="10" y1="50" x2="90" y2="50"/><line x1="10" y1="38" x2="10" y2="62" stroke-width="3"/><line x1="90" y1="38" x2="90" y2="62" stroke-width="3"/><path d="M10 50 L22 45 M10 50 L22 55"/><path d="M90 50 L78 45 M90 50 L78 55"/>
+</svg>

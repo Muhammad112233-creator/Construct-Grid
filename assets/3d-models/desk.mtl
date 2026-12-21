@@ -1,0 +1,5 @@
+newmtl desk
+Kd 0.62 0.52 0.4
+Ks 0.05 0.05 0.05
+Ns 12
+illum 2

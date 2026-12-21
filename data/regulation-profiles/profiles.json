@@ -1,0 +1,1627 @@
+{
+ "version": "1.0",
+ "source": "generated from js/regulations/profiles.js",
+ "notice": "Rules compiled from published codes; UNVERIFIED values must be confirmed with the relevant authority or a qualified professional before construction.",
+ "profiles": [
+  {
+   "id": "dha-lahore",
+   "authority": "DHA Lahore",
+   "area": "Lahore, Punjab",
+   "notes": "Default profile for DHA Lahore housing schemes. Values are UNVERIFIED placeholders — confirm against the current DHA building regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "dha-karachi",
+   "authority": "DHA Karachi",
+   "area": "Karachi, Sindh",
+   "notes": "Default profile for DHA Karachi. Values are UNVERIFIED placeholders — confirm against the current DHA building regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "dha-islamabad",
+   "authority": "DHA Islamabad",
+   "area": "Islamabad",
+   "notes": "Default profile for DHA Islamabad. Values are UNVERIFIED placeholders — confirm against the current DHA building regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "dha-multan",
+   "authority": "DHA Multan",
+   "area": "Multan, Punjab",
+   "notes": "Default profile for DHA Multan. Values are UNVERIFIED placeholders — confirm against the current DHA building regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "dha-bahawalpur",
+   "authority": "DHA Bahawalpur",
+   "area": "Bahawalpur, Punjab",
+   "notes": "Default profile for DHA Bahawalpur. Values are UNVERIFIED placeholders — confirm against the current DHA building regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "lda",
+   "authority": "LDA (Lahore Development Authority)",
+   "area": "Lahore, Punjab",
+   "notes": "Default profile for LDA-regulated areas. Values are UNVERIFIED placeholders — confirm against the current LDA building regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "cda",
+   "authority": "CDA (Capital Development Authority)",
+   "area": "Islamabad",
+   "notes": "Default profile for CDA-regulated areas. Values are UNVERIFIED placeholders — confirm against the current CDA building regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "cantonment",
+   "authority": "Cantonment Board",
+   "area": "Cantonment areas (nationwide)",
+   "notes": "Default profile for cantonment-regulated areas. Values are UNVERIFIED placeholders — confirm against the relevant cantonment board regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "municipal",
+   "authority": "Municipal / TMA Authority",
+   "area": "Municipal areas (nationwide)",
+   "notes": "Generic municipal profile. Values are UNVERIFIED placeholders — confirm against your local municipal building regulations before submission.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  },
+  {
+   "id": "custom",
+   "authority": "Custom Authority Profile",
+   "area": "User defined",
+   "notes": "Fully user-configured profile. Edit every rule to match your authority's published by-laws and record the source document for each rule.",
+   "rules": {
+    "frontSetback": {
+     "name": "Front setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "rearSetback": {
+     "name": "Rear setback",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "sideSetback": {
+     "name": "Side setback (each)",
+     "value": 1.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "groundCoverage": {
+     "name": "Maximum ground coverage",
+     "value": 70,
+     "unit": "%",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "far": {
+     "name": "Floor area ratio (FAR)",
+     "value": 2,
+     "unit": "ratio",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxHeight": {
+     "name": "Maximum building height",
+     "value": 10.5,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "maxFloors": {
+     "name": "Maximum floors (G+2 typical)",
+     "value": 3,
+     "unit": "floors",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoadWidth": {
+     "name": "Minimum road width for approval",
+     "value": 6,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minRoomWidth": {
+     "name": "Minimum habitable room width",
+     "value": 2.4,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minBathSize": {
+     "name": "Minimum bathroom size",
+     "value": 3,
+     "unit": "sqm",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minVentilation": {
+     "name": "Minimum ventilation opening",
+     "value": 10,
+     "unit": "% of floor area",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "minCorridor": {
+     "name": "Minimum corridor width",
+     "value": 1.1,
+     "unit": "m",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "parkingPerUnit": {
+     "name": "Parking spaces per dwelling unit",
+     "value": 1,
+     "unit": "spaces",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    },
+    "basement": {
+     "name": "Basement permitted",
+     "value": 1,
+     "unit": "yes/no",
+     "status": "UNVERIFIED",
+     "source": "",
+     "document": "Authority building by-laws (confirm current edition)",
+     "effectiveDate": "",
+     "version": "1.0",
+     "lastVerified": ""
+    }
+   }
+  }
+ ]
+}

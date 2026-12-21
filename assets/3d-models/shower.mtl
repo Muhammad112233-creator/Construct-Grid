@@ -1,0 +1,5 @@
+newmtl shower
+Kd 0.82 0.86 0.88
+Ks 0.05 0.05 0.05
+Ns 12
+illum 2

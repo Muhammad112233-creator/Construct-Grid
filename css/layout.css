@@ -1,0 +1,99 @@
+/* CONSTRUCT GRID — application layout */
+#app {
+  display: flex; flex-direction: column;
+  height: 100vh; width: 100vw;
+  background: var(--bg-app); color: var(--text-primary);
+}
+#topbar {
+  height: var(--topbar-h); min-height: var(--topbar-h);
+  display: flex; align-items: center; gap: 14px;
+  padding: 0 12px; background: var(--bg-toolbar);
+  border-bottom: 1px solid var(--border);
+}
+#app-title { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+.app-mark {
+  background: var(--accent-strong); color: #fff; font-weight: 700;
+  padding: 2px 6px; border-radius: var(--radius); font-size: 12px; letter-spacing: 0.5px;
+}
+.app-name { font-weight: 600; font-size: 14px; letter-spacing: 0.3px; }
+.app-tag { color: var(--text-muted); font-size: 11px; }
+#command-bar { flex: 1; max-width: 480px; }
+#command-input {
+  width: 100%; padding: 4px 10px;
+  border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--bg-input); color: var(--text-primary);
+}
+#command-input:focus { outline: none; border-color: var(--accent); }
+#topbar-right { margin-left: auto; display: flex; gap: 8px; }
+
+#menubar {
+  height: var(--menubar-h); min-height: var(--menubar-h);
+  display: flex; align-items: stretch;
+  background: var(--bg-panel); border-bottom: 1px solid var(--border);
+  padding-left: 6px;
+}
+.menu-wrap { position: relative; display: flex; }
+.menu-btn {
+  border: none; background: transparent; padding: 0 10px;
+  color: var(--text-primary); font-size: 12.5px;
+}
+.menu-btn:hover { background: var(--bg-hover); }
+.menu-dropdown {
+  display: none; position: absolute; top: 100%; left: 0; z-index: 200;
+  background: var(--bg-panel); border: 1px solid var(--border-strong);
+  min-width: 220px; padding: 4px 0;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.14);
+}
+.menu-dropdown.open { display: block; }
+.menu-item {
+  display: flex; justify-content: space-between; align-items: center; gap: 20px;
+  width: 100%; border: none; background: transparent; text-align: left;
+  padding: 5px 14px; color: var(--text-primary); font-size: 12.5px;
+}
+.menu-item:hover { background: var(--accent-soft); }
+.menu-item kbd { color: var(--text-muted); background: transparent; border: none; }
+.menu-sep { height: 1px; background: var(--divider); margin: 4px 0; }
+
+#main-row { flex: 1; display: flex; min-height: 0; }
+.side-panel {
+  background: var(--bg-panel); overflow: auto;
+  display: flex; flex-direction: column;
+}
+#left-panel { width: var(--panel-w-left); min-width: 130px; border-right: 1px solid var(--border); }
+#right-panel { width: var(--panel-w-right); min-width: 200px; border-left: 1px solid var(--border); }
+.drag-handle { background: transparent; flex: none; position: relative; z-index: 5; }
+.drag-handle.vertical { width: 5px; cursor: col-resize; }
+.drag-handle.horizontal { height: 5px; cursor: row-resize; }
+.drag-handle:hover { background: var(--accent-soft); }
+
+#workspace { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+#workspace-toolbar {
+  display: flex; align-items: center; gap: 16px;
+  padding: 4px 10px; background: var(--bg-toolbar);
+  border-bottom: 1px solid var(--border);
+}
+.workspace-hint { color: var(--text-muted); font-size: 11.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#workspace-body { flex: 1; display: flex; min-height: 0; }
+#workspace-canvas { flex: 1; min-width: 0; position: relative; background: var(--bg-canvas); }
+#workspace-3d { flex: 1; min-width: 0; background: #e8eef2; }
+#workspace-body.split #workspace-canvas,
+#workspace-body.split #workspace-3d { flex: 1; border-left: 1px solid var(--border); }
+
+#bottom-panel {
+  border-top: 1px solid var(--border); background: var(--bg-toolbar);
+  min-height: var(--statusbar-h);
+}
+#statusbar {
+  display: flex; align-items: center; gap: 4px; flex-wrap: wrap;
+  height: var(--statusbar-h); padding: 0 10px;
+  font-size: 11.5px; color: var(--text-secondary);
+}
+.status-item {
+  padding: 2px 8px; border-right: 1px solid var(--divider);
+  white-space: nowrap;
+}
+.status-item:last-child { border-right: none; }
+.save-saving { color: var(--warning); }
+.save-saved { color: var(--success); }
+.save-error { color: var(--error); font-weight: 600; }
+.save-idle { color: var(--text-muted); }

@@ -1,0 +1,40 @@
+/* CONSTRUCT GRID — design tokens (light default; dark overrides in themes.css) */
+:root {
+  /* surfaces */
+  --bg-app: #f4f5f7;
+  --bg-panel: #fbfbfc;
+  --bg-canvas: #ffffff;
+  --bg-toolbar: #eef0f3;
+  --bg-input: #ffffff;
+  --bg-hover: #e9edf2;
+  --bg-active: #dce6f1;
+  /* text */
+  --text-primary: #26292e;
+  --text-secondary: #5b6169;
+  --text-muted: #8a9099;
+  /* lines */
+  --border: #d3d7dc;
+  --border-strong: #b7bdc4;
+  --divider: #e2e5e9;
+  /* accents (restrained) */
+  --accent: #2471a3;
+  --accent-strong: #1a5276;
+  --accent-soft: #d6e6f2;
+  --teal: #117a65;
+  --warning: #b7950b;
+  --warning-bg: #fcf3d9;
+  --error: #c0392b;
+  --error-bg: #f9e0dc;
+  --success: #1e8449;
+  --success-bg: #dff0e4;
+  /* metrics */
+  --topbar-h: 38px;
+  --menubar-h: 26px;
+  --toolbar-h: 62px;
+  --statusbar-h: 26px;
+  --panel-w-left: 172px;
+  --panel-w-right: 264px;
+  --radius: 3px;
+  --font: "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+  --mono: Consolas, "Courier New", monospace;
+}

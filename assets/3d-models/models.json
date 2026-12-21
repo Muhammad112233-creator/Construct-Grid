@@ -1,0 +1,165 @@
+{
+ "version": "1.0",
+ "models": [
+  {
+   "id": "bed",
+   "obj": "assets/3d-models/bed.obj",
+   "mtl": "assets/3d-models/bed.mtl",
+   "bounds": {
+    "w": 1.65,
+    "h": 0.9,
+    "d": 2
+   }
+  },
+  {
+   "id": "sofa",
+   "obj": "assets/3d-models/sofa.obj",
+   "mtl": "assets/3d-models/sofa.mtl",
+   "bounds": {
+    "w": 2.08,
+    "h": 0.97,
+    "d": 0.9
+   }
+  },
+  {
+   "id": "table",
+   "obj": "assets/3d-models/table.obj",
+   "mtl": "assets/3d-models/table.mtl",
+   "bounds": {
+    "w": 1.4,
+    "h": 0.77,
+    "d": 0.8
+   }
+  },
+  {
+   "id": "chair",
+   "obj": "assets/3d-models/chair.obj",
+   "mtl": "assets/3d-models/chair.mtl",
+   "bounds": {
+    "w": 0.45,
+    "h": 0.94,
+    "d": 0.45
+   }
+  },
+  {
+   "id": "wardrobe",
+   "obj": "assets/3d-models/wardrobe.obj",
+   "mtl": "assets/3d-models/wardrobe.mtl",
+   "bounds": {
+    "w": 1.8,
+    "h": 2.1,
+    "d": 0.6
+   }
+  },
+  {
+   "id": "kitchen-counter",
+   "obj": "assets/3d-models/kitchen-counter.obj",
+   "mtl": "assets/3d-models/kitchen-counter.mtl",
+   "bounds": {
+    "w": 2.42,
+    "h": 0.92,
+    "d": 0.64
+   }
+  },
+  {
+   "id": "toilet",
+   "obj": "assets/3d-models/toilet.obj",
+   "mtl": "assets/3d-models/toilet.mtl",
+   "bounds": {
+    "w": 0.38,
+    "h": 0.8200000000000001,
+    "d": 0.6
+   }
+  },
+  {
+   "id": "sink",
+   "obj": "assets/3d-models/sink.obj",
+   "mtl": "assets/3d-models/sink.mtl",
+   "bounds": {
+    "w": 0.55,
+    "h": 1.15,
+    "d": 0.45
+   }
+  },
+  {
+   "id": "bathtub",
+   "obj": "assets/3d-models/bathtub.obj",
+   "mtl": "assets/3d-models/bathtub.mtl",
+   "bounds": {
+    "w": 0.8,
+    "h": 0.5700000000000001,
+    "d": 1.7
+   }
+  },
+  {
+   "id": "shower",
+   "obj": "assets/3d-models/shower.obj",
+   "mtl": "assets/3d-models/shower.mtl",
+   "bounds": {
+    "w": 0.9,
+    "h": 2,
+    "d": 0.9
+   }
+  },
+  {
+   "id": "desk",
+   "obj": "assets/3d-models/desk.obj",
+   "mtl": "assets/3d-models/desk.mtl",
+   "bounds": {
+    "w": 1.3,
+    "h": 0.77,
+    "d": 0.65
+   }
+  },
+  {
+   "id": "bookshelf",
+   "obj": "assets/3d-models/bookshelf.obj",
+   "mtl": "assets/3d-models/bookshelf.mtl",
+   "bounds": {
+    "w": 0.9,
+    "h": 1.9,
+    "d": 0.32
+   }
+  },
+  {
+   "id": "stairs",
+   "obj": "assets/3d-models/stairs.obj",
+   "mtl": "assets/3d-models/stairs.mtl",
+   "bounds": {
+    "w": 1.1,
+    "h": 2.1,
+    "d": 3.3600000000000003
+   }
+  },
+  {
+   "id": "refrigerator",
+   "obj": "assets/3d-models/refrigerator.obj",
+   "mtl": "assets/3d-models/refrigerator.mtl",
+   "bounds": {
+    "w": 0.7,
+    "h": 1.8,
+    "d": 0.68
+   }
+  },
+  {
+   "id": "dining-set",
+   "obj": "assets/3d-models/dining-set.obj",
+   "mtl": "assets/3d-models/dining-set.mtl",
+   "bounds": {
+    "w": 1.6,
+    "h": 0.78,
+    "d": 0.9
+   }
+  },
+  {
+   "id": "tv-unit",
+   "obj": "assets/3d-models/tv-unit.obj",
+   "mtl": "assets/3d-models/tv-unit.mtl",
+   "bounds": {
+    "w": 1.6,
+    "h": 1.1,
+    "d": 0.4
+   }
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+newmtl sink
+Kd 0.96 0.96 0.94
+Ks 0.05 0.05 0.05
+Ns 12
+illum 2

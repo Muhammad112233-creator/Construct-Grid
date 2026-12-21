@@ -1,0 +1,5 @@
+newmtl tv-unit
+Kd 0.42 0.34 0.26
+Ks 0.05 0.05 0.05
+Ns 12
+illum 2

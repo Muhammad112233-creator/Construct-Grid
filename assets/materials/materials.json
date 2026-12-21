@@ -1,0 +1,917 @@
+{
+ "version": "1.0",
+ "generated": "procedural texture library for CONSTRUCT GRID",
+ "usage": "Referenced by the 3D workspace (lazy-loaded); albedo/bump/roughness/normal maps per material.",
+ "materials": [
+  {
+   "id": "wood-oak",
+   "label": "Oak flooring",
+   "category": "wood",
+   "usage": "floors, furniture",
+   "albedo": "assets/textures/wood-oak/albedo.png",
+   "bump": "assets/textures/wood-oak/bump.png",
+   "roughness": "assets/textures/wood-oak/roughness.png",
+   "normal": "assets/textures/wood-oak/normal.png"
+  },
+  {
+   "id": "wood-walnut",
+   "label": "Walnut veneer",
+   "category": "wood",
+   "usage": "furniture, joinery",
+   "albedo": "assets/textures/wood-walnut/albedo.png",
+   "bump": "assets/textures/wood-walnut/bump.png",
+   "roughness": "assets/textures/wood-walnut/roughness.png",
+   "normal": "assets/textures/wood-walnut/normal.png"
+  },
+  {
+   "id": "wood-teak",
+   "label": "Teak decking",
+   "category": "wood",
+   "usage": "outdoor decks",
+   "albedo": "assets/textures/wood-teak/albedo.png",
+   "bump": "assets/textures/wood-teak/bump.png",
+   "roughness": "assets/textures/wood-teak/roughness.png",
+   "normal": "assets/textures/wood-teak/normal.png"
+  },
+  {
+   "id": "wood-pine",
+   "label": "Pine timber",
+   "category": "wood",
+   "usage": "framing, furniture",
+   "albedo": "assets/textures/wood-pine/albedo.png",
+   "bump": "assets/textures/wood-pine/bump.png",
+   "roughness": "assets/textures/wood-pine/roughness.png",
+   "normal": "assets/textures/wood-pine/normal.png"
+  },
+  {
+   "id": "wood-ash",
+   "label": "Ash light wood",
+   "category": "wood",
+   "usage": "floors, furniture",
+   "albedo": "assets/textures/wood-ash/albedo.png",
+   "bump": "assets/textures/wood-ash/bump.png",
+   "roughness": "assets/textures/wood-ash/roughness.png",
+   "normal": "assets/textures/wood-ash/normal.png"
+  },
+  {
+   "id": "wood-bamboo",
+   "label": "Bamboo flooring",
+   "category": "wood",
+   "usage": "floors",
+   "albedo": "assets/textures/wood-bamboo/albedo.png",
+   "bump": "assets/textures/wood-bamboo/bump.png",
+   "roughness": "assets/textures/wood-bamboo/roughness.png",
+   "normal": "assets/textures/wood-bamboo/normal.png"
+  },
+  {
+   "id": "wood-cherry",
+   "label": "Cherry wood",
+   "category": "wood",
+   "usage": "joinery",
+   "albedo": "assets/textures/wood-cherry/albedo.png",
+   "bump": "assets/textures/wood-cherry/bump.png",
+   "roughness": "assets/textures/wood-cherry/roughness.png",
+   "normal": "assets/textures/wood-cherry/normal.png"
+  },
+  {
+   "id": "wood-maple",
+   "label": "Maple wood",
+   "category": "wood",
+   "usage": "floors, furniture",
+   "albedo": "assets/textures/wood-maple/albedo.png",
+   "bump": "assets/textures/wood-maple/bump.png",
+   "roughness": "assets/textures/wood-maple/roughness.png",
+   "normal": "assets/textures/wood-maple/normal.png"
+  },
+  {
+   "id": "wood-ebony",
+   "label": "Ebony-stained wood",
+   "category": "wood",
+   "usage": "feature joinery",
+   "albedo": "assets/textures/wood-ebony/albedo.png",
+   "bump": "assets/textures/wood-ebony/bump.png",
+   "roughness": "assets/textures/wood-ebony/roughness.png",
+   "normal": "assets/textures/wood-ebony/normal.png"
+  },
+  {
+   "id": "tile-ceramic-white",
+   "label": "White ceramic tile",
+   "category": "tile",
+   "usage": "bathrooms, kitchens",
+   "albedo": "assets/textures/tile-ceramic-white/albedo.png",
+   "bump": "assets/textures/tile-ceramic-white/bump.png",
+   "roughness": "assets/textures/tile-ceramic-white/roughness.png",
+   "normal": "assets/textures/tile-ceramic-white/normal.png"
+  },
+  {
+   "id": "tile-porcelain-grey",
+   "label": "Grey porcelain tile",
+   "category": "tile",
+   "usage": "floors",
+   "albedo": "assets/textures/tile-porcelain-grey/albedo.png",
+   "bump": "assets/textures/tile-porcelain-grey/bump.png",
+   "roughness": "assets/textures/tile-porcelain-grey/roughness.png",
+   "normal": "assets/textures/tile-porcelain-grey/normal.png"
+  },
+  {
+   "id": "tile-glazed-blue",
+   "label": "Blue glazed tile",
+   "category": "tile",
+   "usage": "bathrooms, pools",
+   "albedo": "assets/textures/tile-glazed-blue/albedo.png",
+   "bump": "assets/textures/tile-glazed-blue/bump.png",
+   "roughness": "assets/textures/tile-glazed-blue/roughness.png",
+   "normal": "assets/textures/tile-glazed-blue/normal.png"
+  },
+  {
+   "id": "tile-terracotta",
+   "label": "Terracotta tile",
+   "category": "tile",
+   "usage": "outdoor paving",
+   "albedo": "assets/textures/tile-terracotta/albedo.png",
+   "bump": "assets/textures/tile-terracotta/bump.png",
+   "roughness": "assets/textures/tile-terracotta/roughness.png",
+   "normal": "assets/textures/tile-terracotta/normal.png"
+  },
+  {
+   "id": "tile-mosaic",
+   "label": "Mosaic tile",
+   "category": "tile",
+   "usage": "bathrooms, feature walls",
+   "albedo": "assets/textures/tile-mosaic/albedo.png",
+   "bump": "assets/textures/tile-mosaic/bump.png",
+   "roughness": "assets/textures/tile-mosaic/roughness.png",
+   "normal": "assets/textures/tile-mosaic/normal.png"
+  },
+  {
+   "id": "tile-hex-white",
+   "label": "Hex tile white",
+   "category": "tile",
+   "usage": "bathrooms",
+   "albedo": "assets/textures/tile-hex-white/albedo.png",
+   "bump": "assets/textures/tile-hex-white/bump.png",
+   "roughness": "assets/textures/tile-hex-white/roughness.png",
+   "normal": "assets/textures/tile-hex-white/normal.png"
+  },
+  {
+   "id": "tile-subway-white",
+   "label": "Subway tile white",
+   "category": "tile",
+   "usage": "kitchens, bathrooms",
+   "albedo": "assets/textures/tile-subway-white/albedo.png",
+   "bump": "assets/textures/tile-subway-white/bump.png",
+   "roughness": "assets/textures/tile-subway-white/roughness.png",
+   "normal": "assets/textures/tile-subway-white/normal.png"
+  },
+  {
+   "id": "tile-penny-round",
+   "label": "Penny round mosaic",
+   "category": "tile",
+   "usage": "bathrooms",
+   "albedo": "assets/textures/tile-penny-round/albedo.png",
+   "bump": "assets/textures/tile-penny-round/bump.png",
+   "roughness": "assets/textures/tile-penny-round/roughness.png",
+   "normal": "assets/textures/tile-penny-round/normal.png"
+  },
+  {
+   "id": "tile-terrazzo",
+   "label": "Terrazzo tile",
+   "category": "tile",
+   "usage": "floors",
+   "albedo": "assets/textures/tile-terrazzo/albedo.png",
+   "bump": "assets/textures/tile-terrazzo/bump.png",
+   "roughness": "assets/textures/tile-terrazzo/roughness.png",
+   "normal": "assets/textures/tile-terrazzo/normal.png"
+  },
+  {
+   "id": "tile-quarry",
+   "label": "Quarry tile",
+   "category": "tile",
+   "usage": "utility floors",
+   "albedo": "assets/textures/tile-quarry/albedo.png",
+   "bump": "assets/textures/tile-quarry/bump.png",
+   "roughness": "assets/textures/tile-quarry/roughness.png",
+   "normal": "assets/textures/tile-quarry/normal.png"
+  },
+  {
+   "id": "tile-marble-look",
+   "label": "Marble-look porcelain",
+   "category": "tile",
+   "usage": "floors, walls",
+   "albedo": "assets/textures/tile-marble-look/albedo.png",
+   "bump": "assets/textures/tile-marble-look/bump.png",
+   "roughness": "assets/textures/tile-marble-look/roughness.png",
+   "normal": "assets/textures/tile-marble-look/normal.png"
+  },
+  {
+   "id": "marble-carrara",
+   "label": "Carrara marble",
+   "category": "stone",
+   "usage": "floors, counters",
+   "albedo": "assets/textures/marble-carrara/albedo.png",
+   "bump": "assets/textures/marble-carrara/bump.png",
+   "roughness": "assets/textures/marble-carrara/roughness.png",
+   "normal": "assets/textures/marble-carrara/normal.png"
+  },
+  {
+   "id": "marble-negra",
+   "label": "Nero marquina marble",
+   "category": "stone",
+   "usage": "floors, counters",
+   "albedo": "assets/textures/marble-negra/albedo.png",
+   "bump": "assets/textures/marble-negra/bump.png",
+   "roughness": "assets/textures/marble-negra/roughness.png",
+   "normal": "assets/textures/marble-negra/normal.png"
+  },
+  {
+   "id": "marble-beige",
+   "label": "Beige marble",
+   "category": "stone",
+   "usage": "floors, cladding",
+   "albedo": "assets/textures/marble-beige/albedo.png",
+   "bump": "assets/textures/marble-beige/bump.png",
+   "roughness": "assets/textures/marble-beige/roughness.png",
+   "normal": "assets/textures/marble-beige/normal.png"
+  },
+  {
+   "id": "marble-green",
+   "label": "Verde marble",
+   "category": "stone",
+   "usage": "feature floors",
+   "albedo": "assets/textures/marble-green/albedo.png",
+   "bump": "assets/textures/marble-green/bump.png",
+   "roughness": "assets/textures/marble-green/roughness.png",
+   "normal": "assets/textures/marble-green/normal.png"
+  },
+  {
+   "id": "marble-grey-vein",
+   "label": "Grey veined marble",
+   "category": "stone",
+   "usage": "floors, walls",
+   "albedo": "assets/textures/marble-grey-vein/albedo.png",
+   "bump": "assets/textures/marble-grey-vein/bump.png",
+   "roughness": "assets/textures/marble-grey-vein/roughness.png",
+   "normal": "assets/textures/marble-grey-vein/normal.png"
+  },
+  {
+   "id": "marble-travertine",
+   "label": "Travertine",
+   "category": "stone",
+   "usage": "floors, cladding",
+   "albedo": "assets/textures/marble-travertine/albedo.png",
+   "bump": "assets/textures/marble-travertine/bump.png",
+   "roughness": "assets/textures/marble-travertine/roughness.png",
+   "normal": "assets/textures/marble-travertine/normal.png"
+  },
+  {
+   "id": "granite-black",
+   "label": "Black granite",
+   "category": "stone",
+   "usage": "counters, stairs",
+   "albedo": "assets/textures/granite-black/albedo.png",
+   "bump": "assets/textures/granite-black/bump.png",
+   "roughness": "assets/textures/granite-black/roughness.png",
+   "normal": "assets/textures/granite-black/normal.png"
+  },
+  {
+   "id": "granite-grey",
+   "label": "Grey granite",
+   "category": "stone",
+   "usage": "floors, paving",
+   "albedo": "assets/textures/granite-grey/albedo.png",
+   "bump": "assets/textures/granite-grey/bump.png",
+   "roughness": "assets/textures/granite-grey/roughness.png",
+   "normal": "assets/textures/granite-grey/normal.png"
+  },
+  {
+   "id": "granite-red",
+   "label": "Red granite",
+   "category": "stone",
+   "usage": "cladding",
+   "albedo": "assets/textures/granite-red/albedo.png",
+   "bump": "assets/textures/granite-red/bump.png",
+   "roughness": "assets/textures/granite-red/roughness.png",
+   "normal": "assets/textures/granite-red/normal.png"
+  },
+  {
+   "id": "granite-white",
+   "label": "White granite",
+   "category": "stone",
+   "usage": "counters",
+   "albedo": "assets/textures/granite-white/albedo.png",
+   "bump": "assets/textures/granite-white/bump.png",
+   "roughness": "assets/textures/granite-white/roughness.png",
+   "normal": "assets/textures/granite-white/normal.png"
+  },
+  {
+   "id": "granite-green",
+   "label": "Green granite",
+   "category": "stone",
+   "usage": "cladding",
+   "albedo": "assets/textures/granite-green/albedo.png",
+   "bump": "assets/textures/granite-green/bump.png",
+   "roughness": "assets/textures/granite-green/roughness.png",
+   "normal": "assets/textures/granite-green/normal.png"
+  },
+  {
+   "id": "granite-gold",
+   "label": "Gold granite",
+   "category": "stone",
+   "usage": "counters, floors",
+   "albedo": "assets/textures/granite-gold/albedo.png",
+   "bump": "assets/textures/granite-gold/bump.png",
+   "roughness": "assets/textures/granite-gold/roughness.png",
+   "normal": "assets/textures/granite-gold/normal.png"
+  },
+  {
+   "id": "brick-red",
+   "label": "Red brick",
+   "category": "masonry",
+   "usage": "exterior walls",
+   "albedo": "assets/textures/brick-red/albedo.png",
+   "bump": "assets/textures/brick-red/bump.png",
+   "roughness": "assets/textures/brick-red/roughness.png",
+   "normal": "assets/textures/brick-red/normal.png"
+  },
+  {
+   "id": "brick-exposed",
+   "label": "Exposed brick",
+   "category": "masonry",
+   "usage": "feature walls",
+   "albedo": "assets/textures/brick-exposed/albedo.png",
+   "bump": "assets/textures/brick-exposed/bump.png",
+   "roughness": "assets/textures/brick-exposed/roughness.png",
+   "normal": "assets/textures/brick-exposed/normal.png"
+  },
+  {
+   "id": "brick-painted",
+   "label": "Painted brick",
+   "category": "masonry",
+   "usage": "walls",
+   "albedo": "assets/textures/brick-painted/albedo.png",
+   "bump": "assets/textures/brick-painted/bump.png",
+   "roughness": "assets/textures/brick-painted/roughness.png",
+   "normal": "assets/textures/brick-painted/normal.png"
+  },
+  {
+   "id": "brick-grey",
+   "label": "Grey brick",
+   "category": "masonry",
+   "usage": "exterior walls",
+   "albedo": "assets/textures/brick-grey/albedo.png",
+   "bump": "assets/textures/brick-grey/bump.png",
+   "roughness": "assets/textures/brick-grey/roughness.png",
+   "normal": "assets/textures/brick-grey/normal.png"
+  },
+  {
+   "id": "brick-sand",
+   "label": "Sand-coloured brick",
+   "category": "masonry",
+   "usage": "exterior walls",
+   "albedo": "assets/textures/brick-sand/albedo.png",
+   "bump": "assets/textures/brick-sand/bump.png",
+   "roughness": "assets/textures/brick-sand/roughness.png",
+   "normal": "assets/textures/brick-sand/normal.png"
+  },
+  {
+   "id": "brick-clay-thin",
+   "label": "Thin clay brick slips",
+   "category": "masonry",
+   "usage": "cladding",
+   "albedo": "assets/textures/brick-clay-thin/albedo.png",
+   "bump": "assets/textures/brick-clay-thin/bump.png",
+   "roughness": "assets/textures/brick-clay-thin/roughness.png",
+   "normal": "assets/textures/brick-clay-thin/normal.png"
+  },
+  {
+   "id": "concrete-smooth",
+   "label": "Smooth concrete",
+   "category": "concrete",
+   "usage": "slabs, walls",
+   "albedo": "assets/textures/concrete-smooth/albedo.png",
+   "bump": "assets/textures/concrete-smooth/bump.png",
+   "roughness": "assets/textures/concrete-smooth/roughness.png",
+   "normal": "assets/textures/concrete-smooth/normal.png"
+  },
+  {
+   "id": "concrete-board",
+   "label": "Board-formed concrete",
+   "category": "concrete",
+   "usage": "feature walls",
+   "albedo": "assets/textures/concrete-board/albedo.png",
+   "bump": "assets/textures/concrete-board/bump.png",
+   "roughness": "assets/textures/concrete-board/roughness.png",
+   "normal": "assets/textures/concrete-board/normal.png"
+  },
+  {
+   "id": "concrete-polished",
+   "label": "Polished concrete",
+   "category": "concrete",
+   "usage": "floors",
+   "albedo": "assets/textures/concrete-polished/albedo.png",
+   "bump": "assets/textures/concrete-polished/bump.png",
+   "roughness": "assets/textures/concrete-polished/roughness.png",
+   "normal": "assets/textures/concrete-polished/normal.png"
+  },
+  {
+   "id": "concrete-dark",
+   "label": "Dark concrete",
+   "category": "concrete",
+   "usage": "slabs",
+   "albedo": "assets/textures/concrete-dark/albedo.png",
+   "bump": "assets/textures/concrete-dark/bump.png",
+   "roughness": "assets/textures/concrete-dark/roughness.png",
+   "normal": "assets/textures/concrete-dark/normal.png"
+  },
+  {
+   "id": "concrete-aggregate",
+   "label": "Exposed aggregate concrete",
+   "category": "concrete",
+   "usage": "paving",
+   "albedo": "assets/textures/concrete-aggregate/albedo.png",
+   "bump": "assets/textures/concrete-aggregate/bump.png",
+   "roughness": "assets/textures/concrete-aggregate/roughness.png",
+   "normal": "assets/textures/concrete-aggregate/normal.png"
+  },
+  {
+   "id": "concrete-lightweight",
+   "label": "Lightweight concrete block",
+   "category": "concrete",
+   "usage": "blockwork",
+   "albedo": "assets/textures/concrete-lightweight/albedo.png",
+   "bump": "assets/textures/concrete-lightweight/bump.png",
+   "roughness": "assets/textures/concrete-lightweight/roughness.png",
+   "normal": "assets/textures/concrete-lightweight/normal.png"
+  },
+  {
+   "id": "plaster-white",
+   "label": "White plaster",
+   "category": "finish",
+   "usage": "interior walls",
+   "albedo": "assets/textures/plaster-white/albedo.png",
+   "bump": "assets/textures/plaster-white/bump.png",
+   "roughness": "assets/textures/plaster-white/roughness.png",
+   "normal": "assets/textures/plaster-white/normal.png"
+  },
+  {
+   "id": "plaster-textured",
+   "label": "Textured plaster",
+   "category": "finish",
+   "usage": "walls",
+   "albedo": "assets/textures/plaster-textured/albedo.png",
+   "bump": "assets/textures/plaster-textured/bump.png",
+   "roughness": "assets/textures/plaster-textured/roughness.png",
+   "normal": "assets/textures/plaster-textured/normal.png"
+  },
+  {
+   "id": "stucco",
+   "label": "Stucco finish",
+   "category": "finish",
+   "usage": "exterior walls",
+   "albedo": "assets/textures/stucco/albedo.png",
+   "bump": "assets/textures/stucco/bump.png",
+   "roughness": "assets/textures/stucco/roughness.png",
+   "normal": "assets/textures/stucco/normal.png"
+  },
+  {
+   "id": "paint-white-matte",
+   "label": "White matte paint",
+   "category": "paint",
+   "usage": "interior walls",
+   "albedo": "assets/textures/paint-white-matte/albedo.png",
+   "bump": "assets/textures/paint-white-matte/bump.png",
+   "roughness": "assets/textures/paint-white-matte/roughness.png",
+   "normal": "assets/textures/paint-white-matte/normal.png"
+  },
+  {
+   "id": "paint-ivory",
+   "label": "Ivory matte paint",
+   "category": "paint",
+   "usage": "interior walls",
+   "albedo": "assets/textures/paint-ivory/albedo.png",
+   "bump": "assets/textures/paint-ivory/bump.png",
+   "roughness": "assets/textures/paint-ivory/roughness.png",
+   "normal": "assets/textures/paint-ivory/normal.png"
+  },
+  {
+   "id": "paint-grey",
+   "label": "Warm grey matte paint",
+   "category": "paint",
+   "usage": "interior walls",
+   "albedo": "assets/textures/paint-grey/albedo.png",
+   "bump": "assets/textures/paint-grey/bump.png",
+   "roughness": "assets/textures/paint-grey/roughness.png",
+   "normal": "assets/textures/paint-grey/normal.png"
+  },
+  {
+   "id": "paint-charcoal",
+   "label": "Charcoal matte paint",
+   "category": "paint",
+   "usage": "feature walls",
+   "albedo": "assets/textures/paint-charcoal/albedo.png",
+   "bump": "assets/textures/paint-charcoal/bump.png",
+   "roughness": "assets/textures/paint-charcoal/roughness.png",
+   "normal": "assets/textures/paint-charcoal/normal.png"
+  },
+  {
+   "id": "paint-sage",
+   "label": "Sage matte paint",
+   "category": "paint",
+   "usage": "interior walls",
+   "albedo": "assets/textures/paint-sage/albedo.png",
+   "bump": "assets/textures/paint-sage/bump.png",
+   "roughness": "assets/textures/paint-sage/roughness.png",
+   "normal": "assets/textures/paint-sage/normal.png"
+  },
+  {
+   "id": "paint-navy",
+   "label": "Navy matte paint",
+   "category": "paint",
+   "usage": "feature walls",
+   "albedo": "assets/textures/paint-navy/albedo.png",
+   "bump": "assets/textures/paint-navy/bump.png",
+   "roughness": "assets/textures/paint-navy/roughness.png",
+   "normal": "assets/textures/paint-navy/normal.png"
+  },
+  {
+   "id": "paint-terracotta",
+   "label": "Terracotta matte paint",
+   "category": "paint",
+   "usage": "feature walls",
+   "albedo": "assets/textures/paint-terracotta/albedo.png",
+   "bump": "assets/textures/paint-terracotta/bump.png",
+   "roughness": "assets/textures/paint-terracotta/roughness.png",
+   "normal": "assets/textures/paint-terracotta/normal.png"
+  },
+  {
+   "id": "paint-mustard",
+   "label": "Mustard matte paint",
+   "category": "paint",
+   "usage": "feature walls",
+   "albedo": "assets/textures/paint-mustard/albedo.png",
+   "bump": "assets/textures/paint-mustard/bump.png",
+   "roughness": "assets/textures/paint-mustard/roughness.png",
+   "normal": "assets/textures/paint-mustard/normal.png"
+  },
+  {
+   "id": "stone-limestone",
+   "label": "Limestone",
+   "category": "stone",
+   "usage": "cladding, floors",
+   "albedo": "assets/textures/stone-limestone/albedo.png",
+   "bump": "assets/textures/stone-limestone/bump.png",
+   "roughness": "assets/textures/stone-limestone/roughness.png",
+   "normal": "assets/textures/stone-limestone/normal.png"
+  },
+  {
+   "id": "stone-sandstone",
+   "label": "Sandstone",
+   "category": "stone",
+   "usage": "walls, paving",
+   "albedo": "assets/textures/stone-sandstone/albedo.png",
+   "bump": "assets/textures/stone-sandstone/bump.png",
+   "roughness": "assets/textures/stone-sandstone/roughness.png",
+   "normal": "assets/textures/stone-sandstone/normal.png"
+  },
+  {
+   "id": "stone-slate",
+   "label": "Slate",
+   "category": "stone",
+   "usage": "roofing, floors",
+   "albedo": "assets/textures/stone-slate/albedo.png",
+   "bump": "assets/textures/stone-slate/bump.png",
+   "roughness": "assets/textures/stone-slate/roughness.png",
+   "normal": "assets/textures/stone-slate/normal.png"
+  },
+  {
+   "id": "stone-cobble",
+   "label": "Cobblestone",
+   "category": "stone",
+   "usage": "driveways, paths",
+   "albedo": "assets/textures/stone-cobble/albedo.png",
+   "bump": "assets/textures/stone-cobble/bump.png",
+   "roughness": "assets/textures/stone-cobble/roughness.png",
+   "normal": "assets/textures/stone-cobble/normal.png"
+  },
+  {
+   "id": "stone-basalt",
+   "label": "Basalt",
+   "category": "stone",
+   "usage": "paving",
+   "albedo": "assets/textures/stone-basalt/albedo.png",
+   "bump": "assets/textures/stone-basalt/bump.png",
+   "roughness": "assets/textures/stone-basalt/roughness.png",
+   "normal": "assets/textures/stone-basalt/normal.png"
+  },
+  {
+   "id": "stone-quartzite",
+   "label": "Quartzite",
+   "category": "stone",
+   "usage": "cladding",
+   "albedo": "assets/textures/stone-quartzite/albedo.png",
+   "bump": "assets/textures/stone-quartzite/bump.png",
+   "roughness": "assets/textures/stone-quartzite/roughness.png",
+   "normal": "assets/textures/stone-quartzite/normal.png"
+  },
+  {
+   "id": "metal-steel",
+   "label": "Brushed steel",
+   "category": "metal",
+   "usage": "railings, details",
+   "albedo": "assets/textures/metal-steel/albedo.png",
+   "bump": "assets/textures/metal-steel/bump.png",
+   "roughness": "assets/textures/metal-steel/roughness.png",
+   "normal": "assets/textures/metal-steel/normal.png"
+  },
+  {
+   "id": "metal-aluminium",
+   "label": "Aluminium",
+   "category": "metal",
+   "usage": "window frames",
+   "albedo": "assets/textures/metal-aluminium/albedo.png",
+   "bump": "assets/textures/metal-aluminium/bump.png",
+   "roughness": "assets/textures/metal-aluminium/roughness.png",
+   "normal": "assets/textures/metal-aluminium/normal.png"
+  },
+  {
+   "id": "metal-copper",
+   "label": "Copper",
+   "category": "metal",
+   "usage": "roofing, details",
+   "albedo": "assets/textures/metal-copper/albedo.png",
+   "bump": "assets/textures/metal-copper/bump.png",
+   "roughness": "assets/textures/metal-copper/roughness.png",
+   "normal": "assets/textures/metal-copper/normal.png"
+  },
+  {
+   "id": "metal-rust",
+   "label": "Weathered iron",
+   "category": "metal",
+   "usage": "outdoor features",
+   "albedo": "assets/textures/metal-rust/albedo.png",
+   "bump": "assets/textures/metal-rust/bump.png",
+   "roughness": "assets/textures/metal-rust/roughness.png",
+   "normal": "assets/textures/metal-rust/normal.png"
+  },
+  {
+   "id": "metal-black",
+   "label": "Black metal",
+   "category": "metal",
+   "usage": "frames, railings",
+   "albedo": "assets/textures/metal-black/albedo.png",
+   "bump": "assets/textures/metal-black/bump.png",
+   "roughness": "assets/textures/metal-black/roughness.png",
+   "normal": "assets/textures/metal-black/normal.png"
+  },
+  {
+   "id": "metal-brass",
+   "label": "Brass",
+   "category": "metal",
+   "usage": "fittings",
+   "albedo": "assets/textures/metal-brass/albedo.png",
+   "bump": "assets/textures/metal-brass/bump.png",
+   "roughness": "assets/textures/metal-brass/roughness.png",
+   "normal": "assets/textures/metal-brass/normal.png"
+  },
+  {
+   "id": "metal-bronze",
+   "label": "Bronze",
+   "category": "metal",
+   "usage": "fittings, details",
+   "albedo": "assets/textures/metal-bronze/albedo.png",
+   "bump": "assets/textures/metal-bronze/bump.png",
+   "roughness": "assets/textures/metal-bronze/roughness.png",
+   "normal": "assets/textures/metal-bronze/normal.png"
+  },
+  {
+   "id": "glass-clear",
+   "label": "Clear glass",
+   "category": "glass",
+   "usage": "windows",
+   "albedo": "assets/textures/glass-clear/albedo.png",
+   "bump": "assets/textures/glass-clear/bump.png",
+   "roughness": "assets/textures/glass-clear/roughness.png",
+   "normal": "assets/textures/glass-clear/normal.png"
+  },
+  {
+   "id": "glass-frosted",
+   "label": "Frosted glass",
+   "category": "glass",
+   "usage": "partitions",
+   "albedo": "assets/textures/glass-frosted/albedo.png",
+   "bump": "assets/textures/glass-frosted/bump.png",
+   "roughness": "assets/textures/glass-frosted/roughness.png",
+   "normal": "assets/textures/glass-frosted/normal.png"
+  },
+  {
+   "id": "glass-tinted",
+   "label": "Tinted glass",
+   "category": "glass",
+   "usage": "facades",
+   "albedo": "assets/textures/glass-tinted/albedo.png",
+   "bump": "assets/textures/glass-tinted/bump.png",
+   "roughness": "assets/textures/glass-tinted/roughness.png",
+   "normal": "assets/textures/glass-tinted/normal.png"
+  },
+  {
+   "id": "glass-patterned",
+   "label": "Patterned glass",
+   "category": "glass",
+   "usage": "partitions",
+   "albedo": "assets/textures/glass-patterned/albedo.png",
+   "bump": "assets/textures/glass-patterned/bump.png",
+   "roughness": "assets/textures/glass-patterned/roughness.png",
+   "normal": "assets/textures/glass-patterned/normal.png"
+  },
+  {
+   "id": "fabric-linen",
+   "label": "Linen fabric",
+   "category": "fabric",
+   "usage": "upholstery",
+   "albedo": "assets/textures/fabric-linen/albedo.png",
+   "bump": "assets/textures/fabric-linen/bump.png",
+   "roughness": "assets/textures/fabric-linen/roughness.png",
+   "normal": "assets/textures/fabric-linen/normal.png"
+  },
+  {
+   "id": "fabric-leather",
+   "label": "Leather",
+   "category": "fabric",
+   "usage": "upholstery",
+   "albedo": "assets/textures/fabric-leather/albedo.png",
+   "bump": "assets/textures/fabric-leather/bump.png",
+   "roughness": "assets/textures/fabric-leather/roughness.png",
+   "normal": "assets/textures/fabric-leather/normal.png"
+  },
+  {
+   "id": "fabric-grey",
+   "label": "Grey fabric",
+   "category": "fabric",
+   "usage": "upholstery",
+   "albedo": "assets/textures/fabric-grey/albedo.png",
+   "bump": "assets/textures/fabric-grey/bump.png",
+   "roughness": "assets/textures/fabric-grey/roughness.png",
+   "normal": "assets/textures/fabric-grey/normal.png"
+  },
+  {
+   "id": "fabric-velvet",
+   "label": "Velvet",
+   "category": "fabric",
+   "usage": "upholstery",
+   "albedo": "assets/textures/fabric-velvet/albedo.png",
+   "bump": "assets/textures/fabric-velvet/bump.png",
+   "roughness": "assets/textures/fabric-velvet/roughness.png",
+   "normal": "assets/textures/fabric-velvet/normal.png"
+  },
+  {
+   "id": "carpet-beige",
+   "label": "Beige carpet",
+   "category": "soft",
+   "usage": "bedrooms",
+   "albedo": "assets/textures/carpet-beige/albedo.png",
+   "bump": "assets/textures/carpet-beige/bump.png",
+   "roughness": "assets/textures/carpet-beige/roughness.png",
+   "normal": "assets/textures/carpet-beige/normal.png"
+  },
+  {
+   "id": "carpet-grey",
+   "label": "Grey carpet",
+   "category": "soft",
+   "usage": "offices, bedrooms",
+   "albedo": "assets/textures/carpet-grey/albedo.png",
+   "bump": "assets/textures/carpet-grey/bump.png",
+   "roughness": "assets/textures/carpet-grey/roughness.png",
+   "normal": "assets/textures/carpet-grey/normal.png"
+  },
+  {
+   "id": "carpet-charcoal",
+   "label": "Charcoal carpet",
+   "category": "soft",
+   "usage": "offices",
+   "albedo": "assets/textures/carpet-charcoal/albedo.png",
+   "bump": "assets/textures/carpet-charcoal/bump.png",
+   "roughness": "assets/textures/carpet-charcoal/roughness.png",
+   "normal": "assets/textures/carpet-charcoal/normal.png"
+  },
+  {
+   "id": "roof-clay",
+   "label": "Clay roof tile",
+   "category": "roof",
+   "usage": "pitched roofs",
+   "albedo": "assets/textures/roof-clay/albedo.png",
+   "bump": "assets/textures/roof-clay/bump.png",
+   "roughness": "assets/textures/roof-clay/roughness.png",
+   "normal": "assets/textures/roof-clay/normal.png"
+  },
+  {
+   "id": "roof-metal-seam",
+   "label": "Standing seam metal roof",
+   "category": "roof",
+   "usage": "roofs",
+   "albedo": "assets/textures/roof-metal-seam/albedo.png",
+   "bump": "assets/textures/roof-metal-seam/bump.png",
+   "roughness": "assets/textures/roof-metal-seam/roughness.png",
+   "normal": "assets/textures/roof-metal-seam/normal.png"
+  },
+  {
+   "id": "roof-shingle",
+   "label": "Asphalt shingle",
+   "category": "roof",
+   "usage": "pitched roofs",
+   "albedo": "assets/textures/roof-shingle/albedo.png",
+   "bump": "assets/textures/roof-shingle/bump.png",
+   "roughness": "assets/textures/roof-shingle/roughness.png",
+   "normal": "assets/textures/roof-shingle/normal.png"
+  },
+  {
+   "id": "roof-slate",
+   "label": "Slate roof tile",
+   "category": "roof",
+   "usage": "pitched roofs",
+   "albedo": "assets/textures/roof-slate/albedo.png",
+   "bump": "assets/textures/roof-slate/bump.png",
+   "roughness": "assets/textures/roof-slate/roughness.png",
+   "normal": "assets/textures/roof-slate/normal.png"
+  },
+  {
+   "id": "vinyl-wood-look",
+   "label": "Wood-look vinyl",
+   "category": "finish",
+   "usage": "floors",
+   "albedo": "assets/textures/vinyl-wood-look/albedo.png",
+   "bump": "assets/textures/vinyl-wood-look/bump.png",
+   "roughness": "assets/textures/vinyl-wood-look/roughness.png",
+   "normal": "assets/textures/vinyl-wood-look/normal.png"
+  },
+  {
+   "id": "vinyl-concrete-look",
+   "label": "Concrete-look vinyl",
+   "category": "finish",
+   "usage": "floors",
+   "albedo": "assets/textures/vinyl-concrete-look/albedo.png",
+   "bump": "assets/textures/vinyl-concrete-look/bump.png",
+   "roughness": "assets/textures/vinyl-concrete-look/roughness.png",
+   "normal": "assets/textures/vinyl-concrete-look/normal.png"
+  },
+  {
+   "id": "cork",
+   "label": "Cork",
+   "category": "finish",
+   "usage": "floors, walls",
+   "albedo": "assets/textures/cork/albedo.png",
+   "bump": "assets/textures/cork/bump.png",
+   "roughness": "assets/textures/cork/roughness.png",
+   "normal": "assets/textures/cork/normal.png"
+  },
+  {
+   "id": "grass",
+   "label": "Lawn grass",
+   "category": "landscape",
+   "usage": "gardens",
+   "albedo": "assets/textures/grass/albedo.png",
+   "bump": "assets/textures/grass/bump.png",
+   "roughness": "assets/textures/grass/roughness.png",
+   "normal": "assets/textures/grass/normal.png"
+  },
+  {
+   "id": "asphalt",
+   "label": "Asphalt",
+   "category": "site",
+   "usage": "roads, driveways",
+   "albedo": "assets/textures/asphalt/albedo.png",
+   "bump": "assets/textures/asphalt/bump.png",
+   "roughness": "assets/textures/asphalt/roughness.png",
+   "normal": "assets/textures/asphalt/normal.png"
+  },
+  {
+   "id": "gravel",
+   "label": "Gravel",
+   "category": "site",
+   "usage": "paths, drainage",
+   "albedo": "assets/textures/gravel/albedo.png",
+   "bump": "assets/textures/gravel/bump.png",
+   "roughness": "assets/textures/gravel/roughness.png",
+   "normal": "assets/textures/gravel/normal.png"
+  },
+  {
+   "id": "water",
+   "label": "Water",
+   "category": "landscape",
+   "usage": "pools, water features",
+   "albedo": "assets/textures/water/albedo.png",
+   "bump": "assets/textures/water/bump.png",
+   "roughness": "assets/textures/water/roughness.png",
+   "normal": "assets/textures/water/normal.png"
+  },
+  {
+   "id": "soil",
+   "label": "Soil",
+   "category": "landscape",
+   "usage": "planting beds",
+   "albedo": "assets/textures/soil/albedo.png",
+   "bump": "assets/textures/soil/bump.png",
+   "roughness": "assets/textures/soil/roughness.png",
+   "normal": "assets/textures/soil/normal.png"
+  }
+ ]
+}

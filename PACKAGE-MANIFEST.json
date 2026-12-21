@@ -1,0 +1,2054 @@
+{
+ "name": "CONSTRUCT GRID",
+ "version": "1.0.0",
+ "measured": "2026-12-21T07:34:48.067Z",
+ "fileCount": 499,
+ "totalBytes": 139948436,
+ "totalMB": 133.47,
+ "directories": {
+  "assets": {
+   "bytes": 137915274,
+   "mb": 131.53
+  },
+  "data": {
+   "bytes": 834439,
+   "mb": 0.8
+  },
+  "libraries": {
+   "bytes": 629820,
+   "mb": 0.6
+  },
+  "js": {
+   "bytes": 351696,
+   "mb": 0.34
+  },
+  "scripts": {
+   "bytes": 67046,
+   "mb": 0.06
+  },
+  "(root)": {
+   "bytes": 62453,
+   "mb": 0.06
+  },
+  "tests": {
+   "bytes": 38685,
+   "mb": 0.04
+  },
+  "documentation": {
+   "bytes": 28432,
+   "mb": 0.03
+  },
+  "css": {
+   "bytes": 20591,
+   "mb": 0.02
+  }
+ },
+ "sha256": {
+  "index.html": "845a61963354b8117afe84831a1868e464efe84c2a9e2c89de9c10f93d4604d9",
+  "js/app.js": "ca001ad5dcbbb1c5808adf78c82fb85acda371c277981ba8a203530f0fd445d1",
+  "service-worker.js": "1c3ab1c80872433992102d0c9289b761c71c1179157dbd774f9f685dee0f4723",
+  "manifest.json": "db28054420f06200b02c6c4ab7173ec1ee671d11e9166d958aa3ec6e43333004",
+  "data/sample-projects/samples.js": "503d364c75e32b8d36ed51226de1e3a60ba19a1b0b9b85860361a0eb4f6b6d3d",
+  "assets/materials/materials.json": "6dea2d0b860b5133101af5406eabe079428dd12c89357c3a60125a4091780486",
+  "data/furniture-catalog/catalog.json": "816d6108e891b7a87b5f38fc53a3af147bd1c2f40c4755f32d42373c67290b01",
+  "data/regulation-profiles/profiles.json": "5660ffa832897b694a17de627e72e2fef215990a17555d1a2f76043c804f15a5"
+ },
+ "files": [
+  {
+   "path": "assets/3d-models/bathtub.mtl",
+   "bytes": 65
+  },
+  {
+   "path": "assets/3d-models/bathtub.obj",
+   "bytes": 570
+  },
+  {
+   "path": "assets/3d-models/bed.mtl",
+   "bytes": 61
+  },
+  {
+   "path": "assets/3d-models/bed.obj",
+   "bytes": 1102
+  },
+  {
+   "path": "assets/3d-models/bookshelf.mtl",
+   "bytes": 67
+  },
+  {
+   "path": "assets/3d-models/bookshelf.obj",
+   "bytes": 1396
+  },
+  {
+   "path": "assets/3d-models/chair.mtl",
+   "bytes": 63
+  },
+  {
+   "path": "assets/3d-models/chair.obj",
+   "bytes": 1640
+  },
+  {
+   "path": "assets/3d-models/desk.mtl",
+   "bytes": 61
+  },
+  {
+   "path": "assets/3d-models/desk.obj",
+   "bytes": 1101
+  },
+  {
+   "path": "assets/3d-models/dining-set.mtl",
+   "bytes": 66
+  },
+  {
+   "path": "assets/3d-models/dining-set.obj",
+   "bytes": 1383
+  },
+  {
+   "path": "assets/3d-models/kitchen-counter.mtl",
+   "bytes": 73
+  },
+  {
+   "path": "assets/3d-models/kitchen-counter.obj",
+   "bytes": 1146
+  },
+  {
+   "path": "assets/3d-models/models.json",
+   "bytes": 2878
+  },
+  {
+   "path": "assets/3d-models/refrigerator.mtl",
+   "bytes": 70
+  },
+  {
+   "path": "assets/3d-models/refrigerator.obj",
+   "bytes": 861
+  },
+  {
+   "path": "assets/3d-models/shower.mtl",
+   "bytes": 64
+  },
+  {
+   "path": "assets/3d-models/shower.obj",
+   "bytes": 1103
+  },
+  {
+   "path": "assets/3d-models/sink.mtl",
+   "bytes": 62
+  },
+  {
+   "path": "assets/3d-models/sink.obj",
+   "bytes": 829
+  },
+  {
+   "path": "assets/3d-models/sofa.mtl",
+   "bytes": 61
+  },
+  {
+   "path": "assets/3d-models/sofa.obj",
+   "bytes": 1373
+  },
+  {
+   "path": "assets/3d-models/stairs.mtl",
+   "bytes": 63
+  },
+  {
+   "path": "assets/3d-models/stairs.obj",
+   "bytes": 3247
+  },
+  {
+   "path": "assets/3d-models/table.mtl",
+   "bytes": 61
+  },
+  {
+   "path": "assets/3d-models/table.obj",
+   "bytes": 1368
+  },
+  {
+   "path": "assets/3d-models/toilet.mtl",
+   "bytes": 64
+  },
+  {
+   "path": "assets/3d-models/toilet.obj",
+   "bytes": 571
+  },
+  {
+   "path": "assets/3d-models/tv-unit.mtl",
+   "bytes": 65
+  },
+  {
+   "path": "assets/3d-models/tv-unit.obj",
+   "bytes": 570
+  },
+  {
+   "path": "assets/3d-models/wardrobe.mtl",
+   "bytes": 65
+  },
+  {
+   "path": "assets/3d-models/wardrobe.obj",
+   "bytes": 849
+  },
+  {
+   "path": "assets/icons/app-icon-192.png",
+   "bytes": 622
+  },
+  {
+   "path": "assets/icons/app-icon-512.png",
+   "bytes": 1763
+  },
+  {
+   "path": "assets/illustrations/sample-plan-1-kanal-house.png",
+   "bytes": 22162
+  },
+  {
+   "path": "assets/illustrations/sample-plan-10-marla-house.png",
+   "bytes": 19266
+  },
+  {
+   "path": "assets/illustrations/sample-plan-5-marla-house.png",
+   "bytes": 14918
+  },
+  {
+   "path": "assets/illustrations/sample-plan-7-marla-house.png",
+   "bytes": 16678
+  },
+  {
+   "path": "assets/illustrations/sample-plan-commercial-shop.png",
+   "bytes": 12227
+  },
+  {
+   "path": "assets/illustrations/sample-plan-corner-plot.png",
+   "bytes": 17302
+  },
+  {
+   "path": "assets/illustrations/sample-plan-irregular-plot.png",
+   "bytes": 17873
+  },
+  {
+   "path": "assets/illustrations/sample-plan-office-layout.png",
+   "bytes": 15748
+  },
+  {
+   "path": "assets/illustrations/sample-plan-small-residential-house.png",
+   "bytes": 13820
+  },
+  {
+   "path": "assets/illustrations/sample-plan-two-storey-house.png",
+   "bytes": 16669
+  },
+  {
+   "path": "assets/materials/materials.json",
+   "bytes": 31403
+  },
+  {
+   "path": "assets/symbols/column.svg",
+   "bytes": 354
+  },
+  {
+   "path": "assets/symbols/dimension-line.svg",
+   "bytes": 376
+  },
+  {
+   "path": "assets/symbols/door-swing-90.svg",
+   "bytes": 245
+  },
+  {
+   "path": "assets/symbols/door-swing.svg",
+   "bytes": 284
+  },
+  {
+   "path": "assets/symbols/double-door.svg",
+   "bytes": 303
+  },
+  {
+   "path": "assets/symbols/furniture-bed.svg",
+   "bytes": 306
+  },
+  {
+   "path": "assets/symbols/furniture-sofa.svg",
+   "bytes": 375
+  },
+  {
+   "path": "assets/symbols/furniture-table.svg",
+   "bytes": 332
+  },
+  {
+   "path": "assets/symbols/grid-bubble.svg",
+   "bytes": 313
+  },
+  {
+   "path": "assets/symbols/level-marker.svg",
+   "bytes": 356
+  },
+  {
+   "path": "assets/symbols/north-arrow.svg",
+   "bytes": 369
+  },
+  {
+   "path": "assets/symbols/section-cut.svg",
+   "bytes": 338
+  },
+  {
+   "path": "assets/symbols/sink-symbol.svg",
+   "bytes": 276
+  },
+  {
+   "path": "assets/symbols/stair.svg",
+   "bytes": 432
+  },
+  {
+   "path": "assets/symbols/symbols.json",
+   "bytes": 1240
+  },
+  {
+   "path": "assets/symbols/toilet.svg",
+   "bytes": 270
+  },
+  {
+   "path": "assets/symbols/window.svg",
+   "bytes": 351
+  },
+  {
+   "path": "assets/textures/asphalt/albedo.png",
+   "bytes": 2189979
+  },
+  {
+   "path": "assets/textures/asphalt/bump.png",
+   "bytes": 62360
+  },
+  {
+   "path": "assets/textures/asphalt/normal.png",
+   "bytes": 255667
+  },
+  {
+   "path": "assets/textures/asphalt/roughness.png",
+   "bytes": 592588
+  },
+  {
+   "path": "assets/textures/brick-clay-thin/albedo.png",
+   "bytes": 53475
+  },
+  {
+   "path": "assets/textures/brick-clay-thin/bump.png",
+   "bytes": 4850
+  },
+  {
+   "path": "assets/textures/brick-clay-thin/normal.png",
+   "bytes": 13944
+  },
+  {
+   "path": "assets/textures/brick-clay-thin/roughness.png",
+   "bytes": 562155
+  },
+  {
+   "path": "assets/textures/brick-exposed/albedo.png",
+   "bytes": 30995
+  },
+  {
+   "path": "assets/textures/brick-exposed/bump.png",
+   "bytes": 3686
+  },
+  {
+   "path": "assets/textures/brick-exposed/normal.png",
+   "bytes": 9427
+  },
+  {
+   "path": "assets/textures/brick-exposed/roughness.png",
+   "bytes": 562140
+  },
+  {
+   "path": "assets/textures/brick-grey/albedo.png",
+   "bytes": 28083
+  },
+  {
+   "path": "assets/textures/brick-grey/bump.png",
+   "bytes": 3686
+  },
+  {
+   "path": "assets/textures/brick-grey/normal.png",
+   "bytes": 9427
+  },
+  {
+   "path": "assets/textures/brick-grey/roughness.png",
+   "bytes": 562162
+  },
+  {
+   "path": "assets/textures/brick-painted/albedo.png",
+   "bytes": 22672
+  },
+  {
+   "path": "assets/textures/brick-painted/bump.png",
+   "bytes": 3686
+  },
+  {
+   "path": "assets/textures/brick-painted/normal.png",
+   "bytes": 9427
+  },
+  {
+   "path": "assets/textures/brick-painted/roughness.png",
+   "bytes": 562256
+  },
+  {
+   "path": "assets/textures/brick-red/albedo.png",
+   "bytes": 30778
+  },
+  {
+   "path": "assets/textures/brick-red/bump.png",
+   "bytes": 3686
+  },
+  {
+   "path": "assets/textures/brick-red/normal.png",
+   "bytes": 9427
+  },
+  {
+   "path": "assets/textures/brick-red/roughness.png",
+   "bytes": 562082
+  },
+  {
+   "path": "assets/textures/brick-sand/albedo.png",
+   "bytes": 30646
+  },
+  {
+   "path": "assets/textures/brick-sand/bump.png",
+   "bytes": 3686
+  },
+  {
+   "path": "assets/textures/brick-sand/normal.png",
+   "bytes": 9427
+  },
+  {
+   "path": "assets/textures/brick-sand/roughness.png",
+   "bytes": 562233
+  },
+  {
+   "path": "assets/textures/carpet-beige/albedo.png",
+   "bytes": 2320197
+  },
+  {
+   "path": "assets/textures/carpet-beige/bump.png",
+   "bytes": 58750
+  },
+  {
+   "path": "assets/textures/carpet-beige/normal.png",
+   "bytes": 239104
+  },
+  {
+   "path": "assets/textures/carpet-beige/roughness.png",
+   "bytes": 561949
+  },
+  {
+   "path": "assets/textures/carpet-charcoal/albedo.png",
+   "bytes": 2317828
+  },
+  {
+   "path": "assets/textures/carpet-charcoal/bump.png",
+   "bytes": 60742
+  },
+  {
+   "path": "assets/textures/carpet-charcoal/normal.png",
+   "bytes": 246275
+  },
+  {
+   "path": "assets/textures/carpet-charcoal/roughness.png",
+   "bytes": 562097
+  },
+  {
+   "path": "assets/textures/carpet-grey/albedo.png",
+   "bytes": 2319067
+  },
+  {
+   "path": "assets/textures/carpet-grey/bump.png",
+   "bytes": 59435
+  },
+  {
+   "path": "assets/textures/carpet-grey/normal.png",
+   "bytes": 245964
+  },
+  {
+   "path": "assets/textures/carpet-grey/roughness.png",
+   "bytes": 562054
+  },
+  {
+   "path": "assets/textures/concrete-aggregate/albedo.png",
+   "bytes": 191798
+  },
+  {
+   "path": "assets/textures/concrete-aggregate/bump.png",
+   "bytes": 53475
+  },
+  {
+   "path": "assets/textures/concrete-aggregate/normal.png",
+   "bytes": 218375
+  },
+  {
+   "path": "assets/textures/concrete-aggregate/roughness.png",
+   "bytes": 592687
+  },
+  {
+   "path": "assets/textures/concrete-board/albedo.png",
+   "bytes": 120592
+  },
+  {
+   "path": "assets/textures/concrete-board/bump.png",
+   "bytes": 74149
+  },
+  {
+   "path": "assets/textures/concrete-board/normal.png",
+   "bytes": 308195
+  },
+  {
+   "path": "assets/textures/concrete-board/roughness.png",
+   "bytes": 577840
+  },
+  {
+   "path": "assets/textures/concrete-dark/albedo.png",
+   "bytes": 172965
+  },
+  {
+   "path": "assets/textures/concrete-dark/bump.png",
+   "bytes": 78197
+  },
+  {
+   "path": "assets/textures/concrete-dark/normal.png",
+   "bytes": 318240
+  },
+  {
+   "path": "assets/textures/concrete-dark/roughness.png",
+   "bytes": 577773
+  },
+  {
+   "path": "assets/textures/concrete-lightweight/albedo.png",
+   "bytes": 114918
+  },
+  {
+   "path": "assets/textures/concrete-lightweight/bump.png",
+   "bytes": 73804
+  },
+  {
+   "path": "assets/textures/concrete-lightweight/normal.png",
+   "bytes": 304291
+  },
+  {
+   "path": "assets/textures/concrete-lightweight/roughness.png",
+   "bytes": 577723
+  },
+  {
+   "path": "assets/textures/concrete-polished/albedo.png",
+   "bytes": 123789
+  },
+  {
+   "path": "assets/textures/concrete-polished/bump.png",
+   "bytes": 73843
+  },
+  {
+   "path": "assets/textures/concrete-polished/normal.png",
+   "bytes": 303905
+  },
+  {
+   "path": "assets/textures/concrete-polished/roughness.png",
+   "bytes": 578030
+  },
+  {
+   "path": "assets/textures/concrete-smooth/albedo.png",
+   "bytes": 152812
+  },
+  {
+   "path": "assets/textures/concrete-smooth/bump.png",
+   "bytes": 73833
+  },
+  {
+   "path": "assets/textures/concrete-smooth/normal.png",
+   "bytes": 304091
+  },
+  {
+   "path": "assets/textures/concrete-smooth/roughness.png",
+   "bytes": 577844
+  },
+  {
+   "path": "assets/textures/cork/albedo.png",
+   "bytes": 3700793
+  },
+  {
+   "path": "assets/textures/cork/bump.png",
+   "bytes": 38274
+  },
+  {
+   "path": "assets/textures/cork/normal.png",
+   "bytes": 154097
+  },
+  {
+   "path": "assets/textures/cork/roughness.png",
+   "bytes": 522492
+  },
+  {
+   "path": "assets/textures/fabric-grey/albedo.png",
+   "bytes": 1576736
+  },
+  {
+   "path": "assets/textures/fabric-grey/bump.png",
+   "bytes": 46773
+  },
+  {
+   "path": "assets/textures/fabric-grey/normal.png",
+   "bytes": 191053
+  },
+  {
+   "path": "assets/textures/fabric-grey/roughness.png",
+   "bytes": 592711
+  },
+  {
+   "path": "assets/textures/fabric-leather/albedo.png",
+   "bytes": 1590077
+  },
+  {
+   "path": "assets/textures/fabric-leather/bump.png",
+   "bytes": 47640
+  },
+  {
+   "path": "assets/textures/fabric-leather/normal.png",
+   "bytes": 192033
+  },
+  {
+   "path": "assets/textures/fabric-leather/roughness.png",
+   "bytes": 592713
+  },
+  {
+   "path": "assets/textures/fabric-linen/albedo.png",
+   "bytes": 1576967
+  },
+  {
+   "path": "assets/textures/fabric-linen/bump.png",
+   "bytes": 47706
+  },
+  {
+   "path": "assets/textures/fabric-linen/normal.png",
+   "bytes": 193206
+  },
+  {
+   "path": "assets/textures/fabric-linen/roughness.png",
+   "bytes": 592630
+  },
+  {
+   "path": "assets/textures/fabric-velvet/albedo.png",
+   "bytes": 1576559
+  },
+  {
+   "path": "assets/textures/fabric-velvet/bump.png",
+   "bytes": 47758
+  },
+  {
+   "path": "assets/textures/fabric-velvet/normal.png",
+   "bytes": 192095
+  },
+  {
+   "path": "assets/textures/fabric-velvet/roughness.png",
+   "bytes": 592370
+  },
+  {
+   "path": "assets/textures/glass-clear/albedo.png",
+   "bytes": 16913
+  },
+  {
+   "path": "assets/textures/glass-clear/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/glass-clear/normal.png",
+   "bytes": 4546
+  },
+  {
+   "path": "assets/textures/glass-clear/roughness.png",
+   "bytes": 443631
+  },
+  {
+   "path": "assets/textures/glass-frosted/albedo.png",
+   "bytes": 16913
+  },
+  {
+   "path": "assets/textures/glass-frosted/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/glass-frosted/normal.png",
+   "bytes": 4546
+  },
+  {
+   "path": "assets/textures/glass-frosted/roughness.png",
+   "bytes": 443637
+  },
+  {
+   "path": "assets/textures/glass-patterned/albedo.png",
+   "bytes": 54834
+  },
+  {
+   "path": "assets/textures/glass-patterned/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/glass-patterned/normal.png",
+   "bytes": 4546
+  },
+  {
+   "path": "assets/textures/glass-patterned/roughness.png",
+   "bytes": 443586
+  },
+  {
+   "path": "assets/textures/glass-tinted/albedo.png",
+   "bytes": 16912
+  },
+  {
+   "path": "assets/textures/glass-tinted/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/glass-tinted/normal.png",
+   "bytes": 4546
+  },
+  {
+   "path": "assets/textures/glass-tinted/roughness.png",
+   "bytes": 443809
+  },
+  {
+   "path": "assets/textures/granite-black/albedo.png",
+   "bytes": 3696534
+  },
+  {
+   "path": "assets/textures/granite-black/bump.png",
+   "bytes": 38066
+  },
+  {
+   "path": "assets/textures/granite-black/normal.png",
+   "bytes": 153753
+  },
+  {
+   "path": "assets/textures/granite-black/roughness.png",
+   "bytes": 522384
+  },
+  {
+   "path": "assets/textures/granite-gold/albedo.png",
+   "bytes": 3701022
+  },
+  {
+   "path": "assets/textures/granite-gold/bump.png",
+   "bytes": 39146
+  },
+  {
+   "path": "assets/textures/granite-gold/normal.png",
+   "bytes": 155230
+  },
+  {
+   "path": "assets/textures/granite-gold/roughness.png",
+   "bytes": 522472
+  },
+  {
+   "path": "assets/textures/granite-green/albedo.png",
+   "bytes": 3698952
+  },
+  {
+   "path": "assets/textures/granite-green/bump.png",
+   "bytes": 39302
+  },
+  {
+   "path": "assets/textures/granite-green/normal.png",
+   "bytes": 158591
+  },
+  {
+   "path": "assets/textures/granite-green/roughness.png",
+   "bytes": 522558
+  },
+  {
+   "path": "assets/textures/granite-grey/albedo.png",
+   "bytes": 3700110
+  },
+  {
+   "path": "assets/textures/granite-grey/bump.png",
+   "bytes": 37415
+  },
+  {
+   "path": "assets/textures/granite-grey/normal.png",
+   "bytes": 148180
+  },
+  {
+   "path": "assets/textures/granite-grey/roughness.png",
+   "bytes": 522377
+  },
+  {
+   "path": "assets/textures/granite-red/albedo.png",
+   "bytes": 3698999
+  },
+  {
+   "path": "assets/textures/granite-red/bump.png",
+   "bytes": 41607
+  },
+  {
+   "path": "assets/textures/granite-red/normal.png",
+   "bytes": 165730
+  },
+  {
+   "path": "assets/textures/granite-red/roughness.png",
+   "bytes": 522343
+  },
+  {
+   "path": "assets/textures/granite-white/albedo.png",
+   "bytes": 3706876
+  },
+  {
+   "path": "assets/textures/granite-white/bump.png",
+   "bytes": 36888
+  },
+  {
+   "path": "assets/textures/granite-white/normal.png",
+   "bytes": 146198
+  },
+  {
+   "path": "assets/textures/granite-white/roughness.png",
+   "bytes": 522805
+  },
+  {
+   "path": "assets/textures/grass/albedo.png",
+   "bytes": 488326
+  },
+  {
+   "path": "assets/textures/grass/bump.png",
+   "bytes": 96434
+  },
+  {
+   "path": "assets/textures/grass/normal.png",
+   "bytes": 410742
+  },
+  {
+   "path": "assets/textures/grass/roughness.png",
+   "bytes": 562154
+  },
+  {
+   "path": "assets/textures/gravel/albedo.png",
+   "bytes": 697398
+  },
+  {
+   "path": "assets/textures/gravel/bump.png",
+   "bytes": 114635
+  },
+  {
+   "path": "assets/textures/gravel/normal.png",
+   "bytes": 496853
+  },
+  {
+   "path": "assets/textures/gravel/roughness.png",
+   "bytes": 592621
+  },
+  {
+   "path": "assets/textures/marble-beige/albedo.png",
+   "bytes": 637282
+  },
+  {
+   "path": "assets/textures/marble-beige/bump.png",
+   "bytes": 85473
+  },
+  {
+   "path": "assets/textures/marble-beige/normal.png",
+   "bytes": 360011
+  },
+  {
+   "path": "assets/textures/marble-beige/roughness.png",
+   "bytes": 494117
+  },
+  {
+   "path": "assets/textures/marble-carrara/albedo.png",
+   "bytes": 694268
+  },
+  {
+   "path": "assets/textures/marble-carrara/bump.png",
+   "bytes": 84287
+  },
+  {
+   "path": "assets/textures/marble-carrara/normal.png",
+   "bytes": 349803
+  },
+  {
+   "path": "assets/textures/marble-carrara/roughness.png",
+   "bytes": 494216
+  },
+  {
+   "path": "assets/textures/marble-green/albedo.png",
+   "bytes": 775656
+  },
+  {
+   "path": "assets/textures/marble-green/bump.png",
+   "bytes": 84969
+  },
+  {
+   "path": "assets/textures/marble-green/normal.png",
+   "bytes": 356674
+  },
+  {
+   "path": "assets/textures/marble-green/roughness.png",
+   "bytes": 494279
+  },
+  {
+   "path": "assets/textures/marble-grey-vein/albedo.png",
+   "bytes": 788021
+  },
+  {
+   "path": "assets/textures/marble-grey-vein/bump.png",
+   "bytes": 87645
+  },
+  {
+   "path": "assets/textures/marble-grey-vein/normal.png",
+   "bytes": 364926
+  },
+  {
+   "path": "assets/textures/marble-grey-vein/roughness.png",
+   "bytes": 494187
+  },
+  {
+   "path": "assets/textures/marble-negra/albedo.png",
+   "bytes": 603147
+  },
+  {
+   "path": "assets/textures/marble-negra/bump.png",
+   "bytes": 87665
+  },
+  {
+   "path": "assets/textures/marble-negra/normal.png",
+   "bytes": 365386
+  },
+  {
+   "path": "assets/textures/marble-negra/roughness.png",
+   "bytes": 494361
+  },
+  {
+   "path": "assets/textures/marble-travertine/albedo.png",
+   "bytes": 848222
+  },
+  {
+   "path": "assets/textures/marble-travertine/bump.png",
+   "bytes": 85421
+  },
+  {
+   "path": "assets/textures/marble-travertine/normal.png",
+   "bytes": 355506
+  },
+  {
+   "path": "assets/textures/marble-travertine/roughness.png",
+   "bytes": 494438
+  },
+  {
+   "path": "assets/textures/metal-aluminium/albedo.png",
+   "bytes": 1336132
+  },
+  {
+   "path": "assets/textures/metal-aluminium/bump.png",
+   "bytes": 28954
+  },
+  {
+   "path": "assets/textures/metal-aluminium/normal.png",
+   "bytes": 112902
+  },
+  {
+   "path": "assets/textures/metal-aluminium/roughness.png",
+   "bytes": 647692
+  },
+  {
+   "path": "assets/textures/metal-black/albedo.png",
+   "bytes": 16912
+  },
+  {
+   "path": "assets/textures/metal-black/bump.png",
+   "bytes": 28672
+  },
+  {
+   "path": "assets/textures/metal-black/normal.png",
+   "bytes": 111783
+  },
+  {
+   "path": "assets/textures/metal-black/roughness.png",
+   "bytes": 647558
+  },
+  {
+   "path": "assets/textures/metal-brass/albedo.png",
+   "bytes": 16912
+  },
+  {
+   "path": "assets/textures/metal-brass/bump.png",
+   "bytes": 29868
+  },
+  {
+   "path": "assets/textures/metal-brass/normal.png",
+   "bytes": 116916
+  },
+  {
+   "path": "assets/textures/metal-brass/roughness.png",
+   "bytes": 647565
+  },
+  {
+   "path": "assets/textures/metal-bronze/albedo.png",
+   "bytes": 16912
+  },
+  {
+   "path": "assets/textures/metal-bronze/bump.png",
+   "bytes": 30824
+  },
+  {
+   "path": "assets/textures/metal-bronze/normal.png",
+   "bytes": 119304
+  },
+  {
+   "path": "assets/textures/metal-bronze/roughness.png",
+   "bytes": 647451
+  },
+  {
+   "path": "assets/textures/metal-copper/albedo.png",
+   "bytes": 16912
+  },
+  {
+   "path": "assets/textures/metal-copper/bump.png",
+   "bytes": 30094
+  },
+  {
+   "path": "assets/textures/metal-copper/normal.png",
+   "bytes": 115630
+  },
+  {
+   "path": "assets/textures/metal-copper/roughness.png",
+   "bytes": 647640
+  },
+  {
+   "path": "assets/textures/metal-rust/albedo.png",
+   "bytes": 301620
+  },
+  {
+   "path": "assets/textures/metal-rust/bump.png",
+   "bytes": 28692
+  },
+  {
+   "path": "assets/textures/metal-rust/normal.png",
+   "bytes": 113011
+  },
+  {
+   "path": "assets/textures/metal-rust/roughness.png",
+   "bytes": 647847
+  },
+  {
+   "path": "assets/textures/metal-steel/albedo.png",
+   "bytes": 1336693
+  },
+  {
+   "path": "assets/textures/metal-steel/bump.png",
+   "bytes": 28225
+  },
+  {
+   "path": "assets/textures/metal-steel/normal.png",
+   "bytes": 109607
+  },
+  {
+   "path": "assets/textures/metal-steel/roughness.png",
+   "bytes": 647827
+  },
+  {
+   "path": "assets/textures/paint-charcoal/albedo.png",
+   "bytes": 78054
+  },
+  {
+   "path": "assets/textures/paint-charcoal/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/paint-charcoal/normal.png",
+   "bytes": 4562
+  },
+  {
+   "path": "assets/textures/paint-charcoal/roughness.png",
+   "bytes": 522261
+  },
+  {
+   "path": "assets/textures/paint-grey/albedo.png",
+   "bytes": 60799
+  },
+  {
+   "path": "assets/textures/paint-grey/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/paint-grey/normal.png",
+   "bytes": 4562
+  },
+  {
+   "path": "assets/textures/paint-grey/roughness.png",
+   "bytes": 522343
+  },
+  {
+   "path": "assets/textures/paint-ivory/albedo.png",
+   "bytes": 66433
+  },
+  {
+   "path": "assets/textures/paint-ivory/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/paint-ivory/normal.png",
+   "bytes": 4562
+  },
+  {
+   "path": "assets/textures/paint-ivory/roughness.png",
+   "bytes": 522409
+  },
+  {
+   "path": "assets/textures/paint-mustard/albedo.png",
+   "bytes": 67357
+  },
+  {
+   "path": "assets/textures/paint-mustard/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/paint-mustard/normal.png",
+   "bytes": 4562
+  },
+  {
+   "path": "assets/textures/paint-mustard/roughness.png",
+   "bytes": 522533
+  },
+  {
+   "path": "assets/textures/paint-navy/albedo.png",
+   "bytes": 50177
+  },
+  {
+   "path": "assets/textures/paint-navy/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/paint-navy/normal.png",
+   "bytes": 4562
+  },
+  {
+   "path": "assets/textures/paint-navy/roughness.png",
+   "bytes": 522440
+  },
+  {
+   "path": "assets/textures/paint-sage/albedo.png",
+   "bytes": 77145
+  },
+  {
+   "path": "assets/textures/paint-sage/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/paint-sage/normal.png",
+   "bytes": 4562
+  },
+  {
+   "path": "assets/textures/paint-sage/roughness.png",
+   "bytes": 522550
+  },
+  {
+   "path": "assets/textures/paint-terracotta/albedo.png",
+   "bytes": 76827
+  },
+  {
+   "path": "assets/textures/paint-terracotta/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/paint-terracotta/normal.png",
+   "bytes": 4562
+  },
+  {
+   "path": "assets/textures/paint-terracotta/roughness.png",
+   "bytes": 522622
+  },
+  {
+   "path": "assets/textures/paint-white-matte/albedo.png",
+   "bytes": 98154
+  },
+  {
+   "path": "assets/textures/paint-white-matte/bump.png",
+   "bytes": 2385
+  },
+  {
+   "path": "assets/textures/paint-white-matte/normal.png",
+   "bytes": 4562
+  },
+  {
+   "path": "assets/textures/paint-white-matte/roughness.png",
+   "bytes": 522443
+  },
+  {
+   "path": "assets/textures/plaster-textured/albedo.png",
+   "bytes": 173807
+  },
+  {
+   "path": "assets/textures/plaster-textured/bump.png",
+   "bytes": 75147
+  },
+  {
+   "path": "assets/textures/plaster-textured/normal.png",
+   "bytes": 310395
+  },
+  {
+   "path": "assets/textures/plaster-textured/roughness.png",
+   "bytes": 578026
+  },
+  {
+   "path": "assets/textures/plaster-white/albedo.png",
+   "bytes": 108248
+  },
+  {
+   "path": "assets/textures/plaster-white/bump.png",
+   "bytes": 75686
+  },
+  {
+   "path": "assets/textures/plaster-white/normal.png",
+   "bytes": 309792
+  },
+  {
+   "path": "assets/textures/plaster-white/roughness.png",
+   "bytes": 577762
+  },
+  {
+   "path": "assets/textures/roof-clay/albedo.png",
+   "bytes": 21032
+  },
+  {
+   "path": "assets/textures/roof-clay/bump.png",
+   "bytes": 3442
+  },
+  {
+   "path": "assets/textures/roof-clay/normal.png",
+   "bytes": 8208
+  },
+  {
+   "path": "assets/textures/roof-clay/roughness.png",
+   "bytes": 562063
+  },
+  {
+   "path": "assets/textures/roof-metal-seam/albedo.png",
+   "bytes": 16944
+  },
+  {
+   "path": "assets/textures/roof-metal-seam/bump.png",
+   "bytes": 28817
+  },
+  {
+   "path": "assets/textures/roof-metal-seam/normal.png",
+   "bytes": 114446
+  },
+  {
+   "path": "assets/textures/roof-metal-seam/roughness.png",
+   "bytes": 647405
+  },
+  {
+   "path": "assets/textures/roof-shingle/albedo.png",
+   "bytes": 28884
+  },
+  {
+   "path": "assets/textures/roof-shingle/bump.png",
+   "bytes": 4648
+  },
+  {
+   "path": "assets/textures/roof-shingle/normal.png",
+   "bytes": 12873
+  },
+  {
+   "path": "assets/textures/roof-shingle/roughness.png",
+   "bytes": 562081
+  },
+  {
+   "path": "assets/textures/roof-slate/albedo.png",
+   "bytes": 136677
+  },
+  {
+   "path": "assets/textures/roof-slate/bump.png",
+   "bytes": 55139
+  },
+  {
+   "path": "assets/textures/roof-slate/normal.png",
+   "bytes": 223602
+  },
+  {
+   "path": "assets/textures/roof-slate/roughness.png",
+   "bytes": 592403
+  },
+  {
+   "path": "assets/textures/soil/albedo.png",
+   "bytes": 164910
+  },
+  {
+   "path": "assets/textures/soil/bump.png",
+   "bytes": 106434
+  },
+  {
+   "path": "assets/textures/soil/normal.png",
+   "bytes": 456253
+  },
+  {
+   "path": "assets/textures/soil/roughness.png",
+   "bytes": 577775
+  },
+  {
+   "path": "assets/textures/stone-basalt/albedo.png",
+   "bytes": 18067
+  },
+  {
+   "path": "assets/textures/stone-basalt/bump.png",
+   "bytes": 106697
+  },
+  {
+   "path": "assets/textures/stone-basalt/normal.png",
+   "bytes": 457958
+  },
+  {
+   "path": "assets/textures/stone-basalt/roughness.png",
+   "bytes": 592782
+  },
+  {
+   "path": "assets/textures/stone-cobble/albedo.png",
+   "bytes": 167469
+  },
+  {
+   "path": "assets/textures/stone-cobble/bump.png",
+   "bytes": 102514
+  },
+  {
+   "path": "assets/textures/stone-cobble/normal.png",
+   "bytes": 440934
+  },
+  {
+   "path": "assets/textures/stone-cobble/roughness.png",
+   "bytes": 592679
+  },
+  {
+   "path": "assets/textures/stone-limestone/albedo.png",
+   "bytes": 18577
+  },
+  {
+   "path": "assets/textures/stone-limestone/bump.png",
+   "bytes": 104073
+  },
+  {
+   "path": "assets/textures/stone-limestone/normal.png",
+   "bytes": 449894
+  },
+  {
+   "path": "assets/textures/stone-limestone/roughness.png",
+   "bytes": 592751
+  },
+  {
+   "path": "assets/textures/stone-quartzite/albedo.png",
+   "bytes": 18475
+  },
+  {
+   "path": "assets/textures/stone-quartzite/bump.png",
+   "bytes": 105881
+  },
+  {
+   "path": "assets/textures/stone-quartzite/normal.png",
+   "bytes": 454851
+  },
+  {
+   "path": "assets/textures/stone-quartzite/roughness.png",
+   "bytes": 592796
+  },
+  {
+   "path": "assets/textures/stone-sandstone/albedo.png",
+   "bytes": 18591
+  },
+  {
+   "path": "assets/textures/stone-sandstone/bump.png",
+   "bytes": 103862
+  },
+  {
+   "path": "assets/textures/stone-sandstone/normal.png",
+   "bytes": 443843
+  },
+  {
+   "path": "assets/textures/stone-sandstone/roughness.png",
+   "bytes": 592743
+  },
+  {
+   "path": "assets/textures/stone-slate/albedo.png",
+   "bytes": 18149
+  },
+  {
+   "path": "assets/textures/stone-slate/bump.png",
+   "bytes": 106086
+  },
+  {
+   "path": "assets/textures/stone-slate/normal.png",
+   "bytes": 454943
+  },
+  {
+   "path": "assets/textures/stone-slate/roughness.png",
+   "bytes": 592588
+  },
+  {
+   "path": "assets/textures/stucco/albedo.png",
+   "bytes": 106575
+  },
+  {
+   "path": "assets/textures/stucco/bump.png",
+   "bytes": 72107
+  },
+  {
+   "path": "assets/textures/stucco/normal.png",
+   "bytes": 300368
+  },
+  {
+   "path": "assets/textures/stucco/roughness.png",
+   "bytes": 577842
+  },
+  {
+   "path": "assets/textures/tile-ceramic-white/albedo.png",
+   "bytes": 20030
+  },
+  {
+   "path": "assets/textures/tile-ceramic-white/bump.png",
+   "bytes": 3546
+  },
+  {
+   "path": "assets/textures/tile-ceramic-white/normal.png",
+   "bytes": 7247
+  },
+  {
+   "path": "assets/textures/tile-ceramic-white/roughness.png",
+   "bytes": 562201
+  },
+  {
+   "path": "assets/textures/tile-glazed-blue/albedo.png",
+   "bytes": 19827
+  },
+  {
+   "path": "assets/textures/tile-glazed-blue/bump.png",
+   "bytes": 3404
+  },
+  {
+   "path": "assets/textures/tile-glazed-blue/normal.png",
+   "bytes": 6761
+  },
+  {
+   "path": "assets/textures/tile-glazed-blue/roughness.png",
+   "bytes": 562300
+  },
+  {
+   "path": "assets/textures/tile-hex-white/albedo.png",
+   "bytes": 80373
+  },
+  {
+   "path": "assets/textures/tile-hex-white/bump.png",
+   "bytes": 144437
+  },
+  {
+   "path": "assets/textures/tile-hex-white/normal.png",
+   "bytes": 648545
+  },
+  {
+   "path": "assets/textures/tile-hex-white/roughness.png",
+   "bytes": 562179
+  },
+  {
+   "path": "assets/textures/tile-marble-look/albedo.png",
+   "bytes": 478516
+  },
+  {
+   "path": "assets/textures/tile-marble-look/bump.png",
+   "bytes": 3339
+  },
+  {
+   "path": "assets/textures/tile-marble-look/normal.png",
+   "bytes": 6999
+  },
+  {
+   "path": "assets/textures/tile-marble-look/roughness.png",
+   "bytes": 562285
+  },
+  {
+   "path": "assets/textures/tile-mosaic/albedo.png",
+   "bytes": 20525
+  },
+  {
+   "path": "assets/textures/tile-mosaic/bump.png",
+   "bytes": 3404
+  },
+  {
+   "path": "assets/textures/tile-mosaic/normal.png",
+   "bytes": 6761
+  },
+  {
+   "path": "assets/textures/tile-mosaic/roughness.png",
+   "bytes": 562223
+  },
+  {
+   "path": "assets/textures/tile-penny-round/albedo.png",
+   "bytes": 210966
+  },
+  {
+   "path": "assets/textures/tile-penny-round/bump.png",
+   "bytes": 144164
+  },
+  {
+   "path": "assets/textures/tile-penny-round/normal.png",
+   "bytes": 649272
+  },
+  {
+   "path": "assets/textures/tile-penny-round/roughness.png",
+   "bytes": 562193
+  },
+  {
+   "path": "assets/textures/tile-porcelain-grey/albedo.png",
+   "bytes": 21746
+  },
+  {
+   "path": "assets/textures/tile-porcelain-grey/bump.png",
+   "bytes": 3339
+  },
+  {
+   "path": "assets/textures/tile-porcelain-grey/normal.png",
+   "bytes": 6999
+  },
+  {
+   "path": "assets/textures/tile-porcelain-grey/roughness.png",
+   "bytes": 561846
+  },
+  {
+   "path": "assets/textures/tile-quarry/albedo.png",
+   "bytes": 21918
+  },
+  {
+   "path": "assets/textures/tile-quarry/bump.png",
+   "bytes": 3339
+  },
+  {
+   "path": "assets/textures/tile-quarry/normal.png",
+   "bytes": 6999
+  },
+  {
+   "path": "assets/textures/tile-quarry/roughness.png",
+   "bytes": 561897
+  },
+  {
+   "path": "assets/textures/tile-subway-white/albedo.png",
+   "bytes": 23134
+  },
+  {
+   "path": "assets/textures/tile-subway-white/bump.png",
+   "bytes": 3537
+  },
+  {
+   "path": "assets/textures/tile-subway-white/normal.png",
+   "bytes": 7753
+  },
+  {
+   "path": "assets/textures/tile-subway-white/roughness.png",
+   "bytes": 562020
+  },
+  {
+   "path": "assets/textures/tile-terracotta/albedo.png",
+   "bytes": 22369
+  },
+  {
+   "path": "assets/textures/tile-terracotta/bump.png",
+   "bytes": 3339
+  },
+  {
+   "path": "assets/textures/tile-terracotta/normal.png",
+   "bytes": 6999
+  },
+  {
+   "path": "assets/textures/tile-terracotta/roughness.png",
+   "bytes": 562227
+  },
+  {
+   "path": "assets/textures/tile-terrazzo/albedo.png",
+   "bytes": 1061581
+  },
+  {
+   "path": "assets/textures/tile-terrazzo/bump.png",
+   "bytes": 142205
+  },
+  {
+   "path": "assets/textures/tile-terrazzo/normal.png",
+   "bytes": 645907
+  },
+  {
+   "path": "assets/textures/tile-terrazzo/roughness.png",
+   "bytes": 561979
+  },
+  {
+   "path": "assets/textures/vinyl-concrete-look/albedo.png",
+   "bytes": 163659
+  },
+  {
+   "path": "assets/textures/vinyl-concrete-look/bump.png",
+   "bytes": 73243
+  },
+  {
+   "path": "assets/textures/vinyl-concrete-look/normal.png",
+   "bytes": 301880
+  },
+  {
+   "path": "assets/textures/vinyl-concrete-look/roughness.png",
+   "bytes": 577816
+  },
+  {
+   "path": "assets/textures/vinyl-wood-look/albedo.png",
+   "bytes": 761205
+  },
+  {
+   "path": "assets/textures/vinyl-wood-look/bump.png",
+   "bytes": 101778
+  },
+  {
+   "path": "assets/textures/vinyl-wood-look/normal.png",
+   "bytes": 442178
+  },
+  {
+   "path": "assets/textures/vinyl-wood-look/roughness.png",
+   "bytes": 474044
+  },
+  {
+   "path": "assets/textures/water/albedo.png",
+   "bytes": 143296
+  },
+  {
+   "path": "assets/textures/water/bump.png",
+   "bytes": 55512
+  },
+  {
+   "path": "assets/textures/water/normal.png",
+   "bytes": 224245
+  },
+  {
+   "path": "assets/textures/water/roughness.png",
+   "bytes": 463805
+  },
+  {
+   "path": "assets/textures/wood-ash/albedo.png",
+   "bytes": 941631
+  },
+  {
+   "path": "assets/textures/wood-ash/bump.png",
+   "bytes": 104736
+  },
+  {
+   "path": "assets/textures/wood-ash/normal.png",
+   "bytes": 448240
+  },
+  {
+   "path": "assets/textures/wood-ash/roughness.png",
+   "bytes": 474217
+  },
+  {
+   "path": "assets/textures/wood-bamboo/albedo.png",
+   "bytes": 923494
+  },
+  {
+   "path": "assets/textures/wood-bamboo/bump.png",
+   "bytes": 98654
+  },
+  {
+   "path": "assets/textures/wood-bamboo/normal.png",
+   "bytes": 425059
+  },
+  {
+   "path": "assets/textures/wood-bamboo/roughness.png",
+   "bytes": 474011
+  },
+  {
+   "path": "assets/textures/wood-cherry/albedo.png",
+   "bytes": 752946
+  },
+  {
+   "path": "assets/textures/wood-cherry/bump.png",
+   "bytes": 102655
+  },
+  {
+   "path": "assets/textures/wood-cherry/normal.png",
+   "bytes": 438659
+  },
+  {
+   "path": "assets/textures/wood-cherry/roughness.png",
+   "bytes": 474095
+  },
+  {
+   "path": "assets/textures/wood-ebony/albedo.png",
+   "bytes": 656400
+  },
+  {
+   "path": "assets/textures/wood-ebony/bump.png",
+   "bytes": 107230
+  },
+  {
+   "path": "assets/textures/wood-ebony/normal.png",
+   "bytes": 457500
+  },
+  {
+   "path": "assets/textures/wood-ebony/roughness.png",
+   "bytes": 474109
+  },
+  {
+   "path": "assets/textures/wood-maple/albedo.png",
+   "bytes": 797042
+  },
+  {
+   "path": "assets/textures/wood-maple/bump.png",
+   "bytes": 105067
+  },
+  {
+   "path": "assets/textures/wood-maple/normal.png",
+   "bytes": 451259
+  },
+  {
+   "path": "assets/textures/wood-maple/roughness.png",
+   "bytes": 474188
+  },
+  {
+   "path": "assets/textures/wood-oak/albedo.png",
+   "bytes": 809507
+  },
+  {
+   "path": "assets/textures/wood-oak/bump.png",
+   "bytes": 99573
+  },
+  {
+   "path": "assets/textures/wood-oak/normal.png",
+   "bytes": 431070
+  },
+  {
+   "path": "assets/textures/wood-oak/roughness.png",
+   "bytes": 474250
+  },
+  {
+   "path": "assets/textures/wood-pine/albedo.png",
+   "bytes": 853155
+  },
+  {
+   "path": "assets/textures/wood-pine/bump.png",
+   "bytes": 100760
+  },
+  {
+   "path": "assets/textures/wood-pine/normal.png",
+   "bytes": 436455
+  },
+  {
+   "path": "assets/textures/wood-pine/roughness.png",
+   "bytes": 474261
+  },
+  {
+   "path": "assets/textures/wood-teak/albedo.png",
+   "bytes": 789030
+  },
+  {
+   "path": "assets/textures/wood-teak/bump.png",
+   "bytes": 104354
+  },
+  {
+   "path": "assets/textures/wood-teak/normal.png",
+   "bytes": 451442
+  },
+  {
+   "path": "assets/textures/wood-teak/roughness.png",
+   "bytes": 474202
+  },
+  {
+   "path": "assets/textures/wood-walnut/albedo.png",
+   "bytes": 684376
+  },
+  {
+   "path": "assets/textures/wood-walnut/bump.png",
+   "bytes": 104827
+  },
+  {
+   "path": "assets/textures/wood-walnut/normal.png",
+   "bytes": 449508
+  },
+  {
+   "path": "assets/textures/wood-walnut/roughness.png",
+   "bytes": 474196
+  },
+  {
+   "path": "css/components.css",
+   "bytes": 5027
+  },
+  {
+   "path": "css/dialogs.css",
+   "bytes": 2071
+  },
+  {
+   "path": "css/layout.css",
+   "bytes": 4234
+  },
+  {
+   "path": "css/panels.css",
+   "bytes": 3489
+  },
+  {
+   "path": "css/reset.css",
+   "bytes": 822
+  },
+  {
+   "path": "css/responsive.css",
+   "bytes": 822
+  },
+  {
+   "path": "css/themes.css",
+   "bytes": 978
+  },
+  {
+   "path": "css/toolbar.css",
+   "bytes": 1218
+  },
+  {
+   "path": "css/variables.css",
+   "bytes": 989
+  },
+  {
+   "path": "css/workspace.css",
+   "bytes": 941
+  },
+  {
+   "path": "data/furniture-catalog/catalog.json",
+   "bytes": 21701
+  },
+  {
+   "path": "data/regulation-profiles/profiles.json",
+   "bytes": 45108
+  },
+  {
+   "path": "data/sample-projects/1-kanal-house.json",
+   "bytes": 63310
+  },
+  {
+   "path": "data/sample-projects/10-marla-house.json",
+   "bytes": 55772
+  },
+  {
+   "path": "data/sample-projects/5-marla-house.json",
+   "bytes": 35761
+  },
+  {
+   "path": "data/sample-projects/7-marla-house.json",
+   "bytes": 42449
+  },
+  {
+   "path": "data/sample-projects/commercial-shop.json",
+   "bytes": 23348
+  },
+  {
+   "path": "data/sample-projects/corner-plot.json",
+   "bytes": 41193
+  },
+  {
+   "path": "data/sample-projects/irregular-plot.json",
+   "bytes": 38579
+  },
+  {
+   "path": "data/sample-projects/office-layout.json",
+   "bytes": 35420
+  },
+  {
+   "path": "data/sample-projects/samples.js",
+   "bytes": 354894
+  },
+  {
+   "path": "data/sample-projects/small-residential-house.json",
+   "bytes": 28288
+  },
+  {
+   "path": "data/sample-projects/two-storey-house.json",
+   "bytes": 48616
+  },
+  {
+   "path": "documentation/developer-guide.md",
+   "bytes": 4918
+  },
+  {
+   "path": "documentation/export-guide.md",
+   "bytes": 2514
+  },
+  {
+   "path": "documentation/github-pages-guide.md",
+   "bytes": 2415
+  },
+  {
+   "path": "documentation/installation.md",
+   "bytes": 1923
+  },
+  {
+   "path": "documentation/project-format.md",
+   "bytes": 3203
+  },
+  {
+   "path": "documentation/shortcuts.md",
+   "bytes": 1281
+  },
+  {
+   "path": "documentation/troubleshooting.md",
+   "bytes": 3077
+  },
+  {
+   "path": "documentation/user-guide.md",
+   "bytes": 5978
+  },
+  {
+   "path": "documentation/vscode-windows-beginner.md",
+   "bytes": 3123
+  },
+  {
+   "path": "index.html",
+   "bytes": 9092
+  },
+  {
+   "path": "js/app.js",
+   "bytes": 5141
+  },
+  {
+   "path": "js/architecture/engine.js",
+   "bytes": 4889
+  },
+  {
+   "path": "js/cad/engine.js",
+   "bytes": 13761
+  },
+  {
+   "path": "js/cad/render.js",
+   "bytes": 17031
+  },
+  {
+   "path": "js/constraints/checks.js",
+   "bytes": 5390
+  },
+  {
+   "path": "js/core/units.js",
+   "bytes": 5662
+  },
+  {
+   "path": "js/core/utils.js",
+   "bytes": 5654
+  },
+  {
+   "path": "js/drawing/tools.js",
+   "bytes": 40284
+  },
+  {
+   "path": "js/export/dxf.js",
+   "bytes": 6453
+  },
+  {
+   "path": "js/export/engine.js",
+   "bytes": 16132
+  },
+  {
+   "path": "js/furniture/catalog.js",
+   "bytes": 16981
+  },
+  {
+   "path": "js/furniture/engine.js",
+   "bytes": 7383
+  },
+  {
+   "path": "js/generation/engine.js",
+   "bytes": 30672
+  },
+  {
+   "path": "js/geometry/math.js",
+   "bytes": 10955
+  },
+  {
+   "path": "js/project/model.js",
+   "bytes": 19843
+  },
+  {
+   "path": "js/regulations/profiles.js",
+   "bytes": 7964
+  },
+  {
+   "path": "js/storage/db.js",
+   "bytes": 6252
+  },
+  {
+   "path": "js/storage/store.js",
+   "bytes": 3909
+  },
+  {
+   "path": "js/ui/dialogs.js",
+   "bytes": 59209
+  },
+  {
+   "path": "js/ui/ui.js",
+   "bytes": 48659
+  },
+  {
+   "path": "js/validation/engine.js",
+   "bytes": 9479
+  },
+  {
+   "path": "js/visualization-3d/viz.js",
+   "bytes": 9993
+  },
+  {
+   "path": "libraries/OrbitControls.js",
+   "bytes": 26375
+  },
+  {
+   "path": "libraries/three.min.js",
+   "bytes": 603445
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1084
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 708
+  },
+  {
+   "path": "PACKAGE-MANIFEST.json",
+   "bytes": 40546
+  },
+  {
+   "path": "PACKAGE-MANIFEST.md",
+   "bytes": 2604
+  },
+  {
+   "path": "README.md",
+   "bytes": 5102
+  },
+  {
+   "path": "scripts/build-asset-library.js",
+   "bytes": 12342
+  },
+  {
+   "path": "scripts/build-manifest.js",
+   "bytes": 4370
+  },
+  {
+   "path": "scripts/build-samples.js",
+   "bytes": 13984
+  },
+  {
+   "path": "scripts/build-textures.py",
+   "bytes": 36350
+  },
+  {
+   "path": "service-worker.js",
+   "bytes": 3317
+  },
+  {
+   "path": "tests/boot-test.js",
+   "bytes": 4484
+  },
+  {
+   "path": "tests/browser/index.html",
+   "bytes": 5250
+  },
+  {
+   "path": "tests/README.md",
+   "bytes": 1862
+  },
+  {
+   "path": "tests/run-tests.js",
+   "bytes": 18566
+  },
+  {
+   "path": "tests/ui-flow-test.js",
+   "bytes": 8523
+  }
+ ]
+}

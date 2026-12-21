@@ -1,0 +1,14 @@
+/* CONSTRUCT GRID — reset */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body { font-family: "Segoe UI", Roboto, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 1.45; overflow: hidden; }
+button { font-family: inherit; font-size: inherit; cursor: pointer; }
+input, select, textarea { font-family: inherit; font-size: inherit; }
+table { border-collapse: collapse; width: 100%; }
+h1, h2, h3, h4 { margin: 0.4em 0 0.3em; font-weight: 600; }
+h3 { font-size: 16px; } h4 { font-size: 13px; }
+p { margin: 0.4em 0; }
+ul, ol { margin: 0.3em 0; padding-left: 1.3em; }
+img { max-width: 100%; }
+svg { display: block; }
+kbd { background: #e8eaed; border: 1px solid #c9cdd2; border-radius: 3px; padding: 0 5px; font-size: 11px; font-family: Consolas, monospace; }

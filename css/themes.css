@@ -1,0 +1,26 @@
+/* CONSTRUCT GRID — dark workspace theme (optional, professional) */
+body[data-theme="dark"] {
+  --bg-app: #22262b;
+  --bg-panel: #2a2f35;
+  --bg-canvas: #2e3339;
+  --bg-toolbar: #262b30;
+  --bg-input: #333940;
+  --bg-hover: #363c44;
+  --bg-active: #3d4652;
+  --text-primary: #e6e9ec;
+  --text-secondary: #b4bac1;
+  --text-muted: #8a9199;
+  --border: #3c434b;
+  --border-strong: #4a525b;
+  --divider: #363c43;
+  --accent: #4a90c2;
+  --accent-strong: #6aa9d6;
+  --accent-soft: #33465a;
+}
+body[data-theme="dark"] .app-mark { background: var(--accent); color: #fff; }
+body[data-theme="dark"] #cad-canvas { background: var(--bg-canvas); }
+body[data-theme="dark"] kbd { background: #3a4048; border-color: #4a525b; color: var(--text-secondary); }
+body[data-theme="dark"] .hint { background: #2c3238; }
+body[data-theme="dark"] .metric { background: #2c3238; }
+body[data-theme="dark"] .progress-bar { background: var(--accent); }
+body[data-theme="dark"] .btn-primary { color: #fff; }

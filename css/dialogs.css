@@ -1,0 +1,51 @@
+/* CONSTRUCT GRID — dialogs */
+.dialog-overlay {
+  position: fixed; inset: 0; z-index: 500;
+  background: rgba(30, 36, 42, 0.38);
+  display: flex; align-items: center; justify-content: center;
+}
+.dialog {
+  background: var(--bg-panel); border: 1px solid var(--border-strong);
+  width: 440px; max-width: 92vw; max-height: 88vh;
+  display: flex; flex-direction: column;
+  box-shadow: 0 12px 36px rgba(0,0,0,0.22);
+  border-radius: var(--radius);
+}
+.dialog-wide { width: 780px; }
+.dialog-titlebar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 8px 12px; border-bottom: 1px solid var(--border);
+  font-weight: 600; font-size: 13px;
+}
+.dialog-x {
+  border: none; background: transparent; font-size: 16px; line-height: 1;
+  color: var(--text-secondary); padding: 2px 6px;
+}
+.dialog-x:hover { color: var(--error); }
+.dialog-body { padding: 12px 14px; overflow: auto; }
+.dialog-footer {
+  display: flex; justify-content: flex-end; gap: 8px;
+  padding: 10px 14px; border-top: 1px solid var(--border);
+}
+.dialog-msg { font-size: 12.5px; }
+.form-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.form-row label { flex: 0 0 160px; font-size: 12px; color: var(--text-secondary); text-align: right; }
+.form-row .input { flex: 1; }
+.form-row textarea.input { resize: vertical; }
+.hint {
+  font-size: 11px; color: var(--text-muted);
+  background: var(--bg-toolbar); border-left: 3px solid var(--border-strong);
+  padding: 6px 9px; margin: 8px 0 2px;
+}
+.warning {
+  font-size: 11.5px; color: #7d6608;
+  background: var(--warning-bg); border-left: 3px solid var(--warning);
+  padding: 7px 9px; margin: 8px 0 2px;
+}
+.tabs { display: flex; gap: 0; border-bottom: 1px solid var(--border); margin-bottom: 10px; }
+.tab {
+  border: none; background: transparent; padding: 6px 16px;
+  color: var(--text-secondary); border-bottom: 2px solid transparent; font-size: 12px;
+}
+.tab.active { color: var(--accent-strong); border-bottom-color: var(--accent); font-weight: 600; }
+.onboard-steps li { margin-bottom: 6px; font-size: 12.5px; }
